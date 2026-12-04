@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CiArpeConnect – ricezione e decodifica per SDRplay</title>
-<meta name="description" content="CiArpeConnect 2.1 Beta: ricezione, waterfall, decoder digitali e traduzione offline per ricevitori SDRplay. Prova gratuita 14 giorni, licenza 39 EUR.">
+<meta name="description" content="CiArpeConnect 2.2 Beta: ricezione HF e VHF/UHF, waterfall, decoder digitali (ADS-B, AIS, ACARS, DRM, FT8...) e traduzione offline per ricevitori SDRplay. Prova gratuita 14 giorni, licenza 39 EUR.">
 <link rel="icon" href="favicon.png">
 <style>
   /* Pagina statica autonoma: nessuno script o servizio esterno. */
@@ -55,8 +55,8 @@
   <div class="wrap hero">
     <img src="icona.png" alt="Icona CiArpeConnect">
     <div>
-      <h1>CiArpeConnect 2.1 Beta<small>Ricezione, waterfall, decoder digitali e traduzione offline per ricevitori SDRplay</small></h1>
-      <p class="lead">Un unico programma per sintonizzare, ascoltare, riconoscere e decodificare i segnali HF – dalle utility ai radioamatori – con traduzione in italiano che funziona senza internet.</p>
+      <h1>CiArpeConnect 2.2 Beta<small>Ricezione, waterfall, decoder digitali e traduzione offline per ricevitori SDRplay</small></h1>
+      <p class="lead">Un unico programma per sintonizzare, ascoltare, riconoscere e decodificare i segnali HF, VHF e UHF – dalle utility ai radioamatori, dagli aerei alle navi – con traduzione in italiano che funziona senza internet.</p>
       <div class="buttons">
         <a class="btn try" href="#download">Prova gratis 14 giorni</a>
         <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/39EUR" rel="noopener">Acquista – 39 € con PayPal</a>
@@ -71,16 +71,20 @@
     <div class="card"><h3>Due modi di ricevere</h3><p>RSPdx / RSPdx-R2 in collegamento diretto (API SDRplay) oppure qualsiasi ricevitore gestito da SDRconnect tramite WebSocket.</p></div>
     <div class="card"><h3>Spettro e waterfall</h3><p>Sintonia con clic, zoom, velocità regolabile, scanner di banda con soglia SNR, registrazione audio e brevi catture IQ.</p></div>
     <div class="card"><h3>Database frequenze</h3><p>EiBi, AOKI, HFCC e log utility: mostra cosa è in onda all'ora UTC attuale e il modo consigliato.</p></div>
+    <div class="card"><h3>Nuovo: VHF / UHF</h3><p>ADS-B con mappa degli aerei, AIS delle navi, ACARS e VDL2, RDS delle radio FM, DAB+, sensori 433/868 MHz. Ascolto FM e NFM pulito.</p></div>
+    <div class="card"><h3>Nuovo: chiavette RTL-SDR</h3><p>Supporto sperimentale per RTL2832U e RTL-SDR Blog V3/V4 (driver WinUSB con Zadig).</p></div>
     <div class="card"><h3>Decoder Lab</h3><p>Riconoscimento del segnale e decoder integrati per i principali modi digitali (vedi elenco qui sotto).</p></div>
     <div class="card"><h3>Traduzione offline</h3><p>Messaggi decodificati e parlato tradotti in italiano con modelli locali: nessun dato inviato a servizi esterni.</p></div>
     <div class="card"><h3>Ascolto pulito</h3><p>Riduzione del rumore (anche con IA), notch, filtri e controlli di tono; previsione di propagazione HF.</p></div>
   </div>
 
   <h2>Decoder</h2>
-  <p>Provati dall'autore su segnali reali:</p>
+  <p>Provati dall'autore su segnali reali – HF:</p>
   <div class="tags"><span>CW</span><span>RTTY</span><span>SITOR-B / NAVTEX</span><span>METEOFAX (WEFAX)</span><span>SSTV</span><span>FT4 / FT8</span><span>HFDL</span><span>STANAG 4285</span><span>ALE 2G</span><span>DSC</span><span>DRM</span><span>JS8</span><span>PSK31</span><span>WSPR</span></div>
+  <p style="margin-top:14px">VHF / UHF:</p>
+  <div class="tags"><span>ADS-B</span><span>AIS</span><span>ACARS VHF</span><span>VDL Mode 2</span><span>RDS</span><span>DAB+</span><span>RTL_433</span></div>
   <p style="margin-top:14px">Sperimentali (inclusi, ma non ancora confermati in ricezione reale):</p>
-  <div class="tags exp"><span>PSK63</span><span>Olivia</span><span>MFSK16 / MFSK32</span><span>ARQ-E / E3</span></div>
+  <div class="tags exp"><span>PSK63</span><span>Olivia</span><span>MFSK16 / MFSK32</span><span>ARQ-E / E3</span><span>Voce digitale DMR/D-STAR/YSF/P25/NXDN (DSD-FME)</span><span>DSC canale 70</span><span>Radiofari 406 MHz</span><span>Radiosonde</span><span>APRS</span><span>POCSAG / FLEX</span><span>Meteor-M LRPT</span><span>Chiavette RTL-SDR</span></div>
 
   <h2 id="video">Video</h2>
   <p>Presentazione di 1 minuto e mezzo (in inglese): <a href="https://youtu.be/YB4zjcv9KR4" rel="noopener">guardala su YouTube</a>.
@@ -89,20 +93,20 @@
   <h2>Requisiti</h2>
   <ul>
     <li>Windows 10 o 11 a 64 bit, consigliati 8 GB di RAM e 12 GB liberi su disco.</li>
-    <li>Ricevitore SDRplay: RSPdx / RSPdx-R2 (diretto, con API SDRplay 3.x) oppure tramite SDRconnect.</li>
+    <li>Ricevitore SDRplay: RSPdx / RSPdx-R2 (diretto, con API SDRplay 3.x) oppure tramite SDRconnect. Sperimentale: chiavette RTL-SDR.</li>
     <li>Facoltativo: cavo audio virtuale (VB-CABLE) per decoder esterni.</li>
   </ul>
 
   <h2 id="download">Prova gratuita</h2>
-  <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 4,3 GB, diviso in 4 file da tenere nella stessa cartella.</p>
-  <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.1.0-beta">Scarica i 4 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, tutti e quattro i file <code>CiArpeConnect_2.1.0_Beta_Setup</code> (.exe e -1/-2/-3.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 4,5 GB, diviso in 4 file da tenere nella stessa cartella.</p>
+  <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.2.0-beta">Scarica i 4 file da GitHub</a></p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, tutti e quattro i file <code>CiArpeConnect_2.2.0_Beta_Setup</code> (.exe e -1/-2/-3.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.1.0_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">516c7b5de442755281a1e8773da4e2ec56ddc7c8a3963879baa65bdb2fa274b3</code></li>
-      <li><code>CiArpeConnect_2.1.0_Beta_Setup-2.bin</code><br><code style="font-size:.8rem;word-break:break-all">21e4206d3b80769c033ebb52a919c4aa758b29d8a4d54c2391b0431771cb71a4</code></li>
-      <li><code>CiArpeConnect_2.1.0_Beta_Setup-3.bin</code><br><code style="font-size:.8rem;word-break:break-all">be03be5825fb5f513fdfc70d05870d78a6b20378e0f7727b6c2443ded438a904</code></li>
-      <li><code>CiArpeConnect_2.1.0_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">7b80c29f4da00cc5a2ef4a10c204f4257b83aa9cdf57f0fb5c6c2ce641dc82ff</code></li>
+      <li><code>CiArpeConnect_2.2.0_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">6ca0efdc406079f27d06ac3ed47ff1900e3b013a87fa93b510f88e0bbaa81e38</code></li>
+      <li><code>CiArpeConnect_2.2.0_Beta_Setup-2.bin</code><br><code style="font-size:.8rem;word-break:break-all">2a627a2bc2f54902d5f830bb4d5d4b3b84e6c4c2db0d029fcc5490f9072e3016</code></li>
+      <li><code>CiArpeConnect_2.2.0_Beta_Setup-3.bin</code><br><code style="font-size:.8rem;word-break:break-all">ce21f05c4e4455fcecdc89250abc054639d08f8a50a8fd4eed610d8480672742</code></li>
+      <li><code>CiArpeConnect_2.2.0_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">9882f96df1a5dc0b719595b7c4931a21c819daf1c84b82bf609bedaf989a1ae2</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
@@ -121,7 +125,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.1.0_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.0_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -137,15 +141,15 @@
 
   <section lang="en">
   <h2>In English</h2>
-  <p>CiArpeConnect 2.1 Beta is a Windows receiver, decoder and offline translator for SDRplay radios: RSPdx / RSPdx-R2 direct (SDRplay API 3.x) or any receiver through SDRconnect.
+  <p>CiArpeConnect 2.2 Beta is a Windows receiver, decoder and offline translator for SDRplay radios: RSPdx / RSPdx-R2 direct (SDRplay API 3.x) or any receiver through SDRconnect. New in 2.2: a VHF/UHF section and experimental RTL-SDR dongle support (WinUSB driver via Zadig).
   Spectrum and waterfall, a frequency database (EiBi, AOKI, HFCC, utility logs) showing what is on the air now, a band scanner, noise reduction and HF propagation.</p>
-  <p><b>Decoders confirmed on real signals:</b> CW, RTTY, SITOR-B / NAVTEX, WEFAX, SSTV, FT4 / FT8, HFDL, STANAG 4285, ALE 2G, DSC, DRM, JS8, PSK31, WSPR.
-  <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3.</p>
+  <p><b>Decoders confirmed on real signals:</b> CW, RTTY, SITOR-B / NAVTEX, WEFAX, SSTV, FT4 / FT8, HFDL, STANAG 4285, ALE 2G, DSC, DRM, JS8, PSK31, WSPR; VHF/UHF: ADS-B, AIS, ACARS VHF, VDL Mode 2, FM RDS, DAB+, RTL_433.
+  <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/YB4zjcv9KR4" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.1.0-beta">GitHub download page</a> get all four <code>CiArpeConnect_2.1.0_Beta_Setup</code> files (.exe and -1/-2/-3.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 4.3 GB; SHA-256 codes above).</p>
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.2.0-beta">GitHub download page</a> get all four <code>CiArpeConnect_2.2.0_Beta_Setup</code> files (.exe and -1/-2/-3.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 4.5 GB; SHA-256 codes above).</p>
   <p><b>Full licence – 39 EUR:</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.1.0_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.0_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>
   </section>

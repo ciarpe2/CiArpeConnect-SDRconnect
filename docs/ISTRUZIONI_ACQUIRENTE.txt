@@ -1,10 +1,10 @@
-CiArpeConnect 2.1 Beta - Installazione, prova gratuita e attivazione
+CiArpeConnect 2.2 Beta - Installazione, prova gratuita e attivazione
 =====================================================================
 (English below)
 
 1. COSA SERVE
 - PC con Windows 10 o 11 a 64 bit. Consigliati 8 GB di RAM e 12 GB liberi su disco
-  (4,3 GB di download + circa 7 GB installati).
+  (4,5 GB di download + circa 7 GB installati).
 - Un ricevitore SDRplay: RSPdx / RSPdx-R2 in collegamento diretto, oppure un
   ricevitore usato tramite il programma SDRconnect di SDRplay (collegamento WebSocket).
 - Per il collegamento diretto: le API SDRplay 3.x installate (dal sito di SDRplay).
@@ -12,12 +12,12 @@ CiArpeConnect 2.1 Beta - Installazione, prova gratuita e attivazione
 
 2. SCARICARE
 Pagina ufficiale: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
-File: https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.1.0-beta (sezione Assets)
+File: https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.2.0-beta (sezione Assets)
 Il programma di installazione e' composto da 4 file che devono stare NELLA STESSA CARTELLA:
-  CiArpeConnect_2.1.0_Beta_Setup.exe
-  CiArpeConnect_2.1.0_Beta_Setup-1.bin
-  CiArpeConnect_2.1.0_Beta_Setup-2.bin
-  CiArpeConnect_2.1.0_Beta_Setup-3.bin
+  CiArpeConnect_2.2.0_Beta_Setup.exe
+  CiArpeConnect_2.2.0_Beta_Setup-1.bin
+  CiArpeConnect_2.2.0_Beta_Setup-2.bin
+  CiArpeConnect_2.2.0_Beta_Setup-3.bin
 Se ne manca uno l'installazione si ferma chiedendo il "disco" successivo.
 Controllo facoltativo dell'integrita': i codici SHA-256 dei 4 file sono pubblicati nella
 pagina di download. In PowerShell:  Get-FileHash nomefile
