@@ -4,10 +4,11 @@ Ricezione, waterfall, decoder digitali e traduzione offline per ricevitori SDRpl
 (RSPdx / RSPdx-R2 in collegamento diretto oppure tramite SDRconnect), ora anche in VHF/UHF
 (ADS-B, AIS, ACARS, VDL2, RDS, DAB+) e con chiavette RTL-SDR (sperimentale). Windows 10/11 a 64 bit.
 
-## Versione attuale: 2.2.0 Beta
+## Versione attuale: 2.2.1 Beta
 
 - Pagina del prodotto, istruzioni e acquisto: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
-- Download (4 file da tenere nella stessa cartella): https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.2.0-beta
+- Download (2 file da tenere nella stessa cartella, circa 0,9 GB): https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest
+- Modelli voce e traduzione (circa 4,2 GB): li scarica il programma la prima volta che usi la traduzione.
 - Video di presentazione (in inglese, 1:27): https://youtu.be/YB4zjcv9KR4
 - CiArpeConnect e CiArpeSDS (programma per lo scanner Uniden SDS200) in un'unica pagina: https://www.criservizi.it/ciarpe/
 
@@ -17,7 +18,7 @@ di attivazione arriva per email e sblocca il programma senza scadenza.
 Windows può mostrare "Editore sconosciuto": clicca *Ulteriori informazioni* → *Esegui comunque*.
 Istruzioni complete: [docs/ISTRUZIONI_ACQUIRENTE.txt](docs/ISTRUZIONI_ACQUIRENTE.txt).
 
-Le versioni precedenti (1.x, 2.0.0 prova e 2.1.0) sono superate: usa solo la 2.2.0. Novità: [RELEASE_NOTES_2.2.0_BETA.md](RELEASE_NOTES_2.2.0_BETA.md).
+Le versioni precedenti sono superate: usa solo la 2.2.1. Novità: [RELEASE_NOTES_2.2.1_BETA.md](RELEASE_NOTES_2.2.1_BETA.md).
 
 Contatti: ciarpeservizio@gmail.com
 
@@ -29,10 +30,11 @@ CiArpeConnect is a Windows 10/11 (64-bit) receiver, waterfall, digital decoder a
 for SDRplay radios (RSPdx / RSPdx-R2 direct, or any receiver through SDRplay's SDRconnect), now also
 VHF/UHF (ADS-B, AIS, ACARS, VDL2, RDS, DAB+) and experimental RTL-SDR dongle support.
 
-### Current version: 2.2.0 Beta
+### Current version: 2.2.1 Beta
 
 - Product page, instructions and purchase: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
-- Download (4 files to keep in the same folder): https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/tag/v2.2.0-beta
+- Download (2 files to keep in the same folder, about 0.9 GB): https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest
+- Voice and translation models (about 4.2 GB): the program downloads them the first time you use translation.
 - Presentation video (1:27): https://youtu.be/YB4zjcv9KR4
 - CiArpeConnect and CiArpeSDS (software for the Uniden SDS200 scanner) on one page: https://www.criservizi.it/ciarpe/
 
@@ -42,6 +44,6 @@ to you and unlocks the program with no expiry.
 Windows may show "Unknown publisher": click *More info* → *Run anyway*.
 Full instructions (Italian and English): [docs/ISTRUZIONI_ACQUIRENTE.txt](docs/ISTRUZIONI_ACQUIRENTE.txt).
 
-Older versions (1.x, 2.0.0 trial and 2.1.0) are superseded: use 2.2.0 only. What's new: [RELEASE_NOTES_2.2.0_BETA.md](RELEASE_NOTES_2.2.0_BETA.md).
+Older versions are superseded: use 2.2.1 only. What's new: [RELEASE_NOTES_2.2.1_BETA.md](RELEASE_NOTES_2.2.1_BETA.md).
 
 Contact: ciarpeservizio@gmail.com
