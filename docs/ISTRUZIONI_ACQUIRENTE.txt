@@ -14,12 +14,12 @@ CiArpeConnect 2.2 Beta - Installazione, prova gratuita e attivazione
 Pagina ufficiale: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
 File: https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest (sezione Assets)
 Il programma di installazione e' composto da 2 file che devono stare NELLA STESSA CARTELLA:
-  CiArpeConnect_2.2.1_Beta_Setup.exe
-  CiArpeConnect_2.2.1_Beta_Setup-1.bin
+  CiArpeConnect_2.2.2_Beta_Setup.exe
+  CiArpeConnect_2.2.2_Beta_Setup-1.bin
 Se ne manca uno l'installazione si ferma chiedendo il "disco" successivo.
 I modelli per voce e traduzione (circa 4,2 GB) non sono nel setup: alla prima TRADUZIONE
 LIVE o traduzione nei decoder il programma propone di scaricarli da GitHub e li verifica.
-Chi aggiorna dalla 2.2.0 li ha gia'. Tutto il resto funziona anche senza.
+Chi aggiorna dalla 2.2.0 o 2.2.1 li ha gia'. Tutto il resto funziona anche senza.
 Controllo facoltativo dell'integrita': i codici SHA-256 dei 2 file sono pubblicati nella
 pagina di download. In PowerShell:  Get-FileHash nomefile
 
@@ -75,7 +75,7 @@ receiver (RSPdx/RSPdx-R2 direct with SDRplay API 3.x, or any receiver through SD
 SDRconnect WebSocket link).
 Download (about 0.9 GB): keep the 2 setup files (.exe and -1.bin) in the same folder.
 Voice and translation models (about 4.2 GB) are downloaded by the program the first
-time you use translation; upgrades from 2.2.0 keep the models already installed.
+time you use translation; upgrades from 2.2.0 or 2.2.1 keep the models already installed.
 Install: double-click the .exe. Windows may show "Windows protected your PC" / "Unknown
 publisher" because the program has no paid code-signing certificate. Click "More info",
 check the file name, then "Run anyway". No administrator rights are needed.

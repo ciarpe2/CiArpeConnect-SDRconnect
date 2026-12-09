@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CiArpeConnect – SDRplay receiver and decoder suite for Windows</title>
+<meta name="description" content="CiArpeConnect 2.2 Beta: HF and VHF/UHF reception, waterfall, digital decoders (ADS-B, AIS, ACARS, DRM, FT8...) and offline translation for SDRplay radios. Free 14-day trial, licence 39 EUR (about US$ 42).">
+<link rel="icon" href="../favicon.png">
+<style>
+  /* Pagina statica autonoma: nessuno script o servizio esterno. */
+  :root {
+    --navy: #0b1d33; --navy2: #12355c; --panel: #13283f; --line: #24476d;
+    --text: #e6eef8; --muted: #a9bdd4; --cyan: #5bd0ff; --yellow: #ffd228; --red: #ff4d5e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--navy); color: var(--text);
+         font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color: var(--cyan); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+  header { background: linear-gradient(180deg, var(--navy2), var(--navy)); padding: 48px 0 32px; }
+  .hero { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 128px; height: 128px; }
+  h1 { font-size: 2.3rem; margin: 0; line-height: 1.15; }
+  h1 small { display: block; font-size: 1rem; color: var(--muted); font-weight: 400; margin-top: 6px; }
+  h2 { font-size: 1.5rem; margin: 44px 0 14px; color: var(--yellow); }
+  .lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; }
+  .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .btn { display: inline-block; padding: 13px 22px; border-radius: 10px; font-weight: 700;
+         text-decoration: none; border: 2px solid var(--cyan); }
+  .btn.buy { background: var(--yellow); color: #1b1b1b; border-color: var(--yellow); }
+  .btn.try { color: var(--cyan); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--cyan); }
+  .card p, .card ul { margin: 0; color: var(--muted); }
+  ul { padding-left: 20px; }
+  .tags span { display: inline-block; margin: 3px 4px 3px 0; padding: 2px 10px; border-radius: 99px;
+               background: #0e3a2a; border: 1px solid #2f8a5c; font-size: .9rem; }
+  .tags.exp span { background: #3a300e; border-color: #8a742f; }
+  ol.steps { counter-reset: s; list-style: none; padding: 0; }
+  ol.steps li { counter-increment: s; position: relative; padding: 0 0 14px 46px; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px;
+                        border-radius: 50%; background: var(--cyan); color: var(--navy); font-weight: 800;
+                        display: flex; align-items: center; justify-content: center; }
+  .notice { border-left: 4px solid var(--yellow); background: var(--panel); padding: 14px 18px; border-radius: 0 10px 10px 0; }
+  .price { font-size: 2.4rem; font-weight: 800; color: var(--yellow); }
+  .shots img { width:100%; border-radius:10px; border:1px solid var(--line); }
+  .usd { font-size: 1.1rem; color: var(--muted); font-weight: 400; }
+  .todo { background: #fff3a0; color: #3a3000; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+  code { background: #0a1626; padding: 1px 6px; border-radius: 4px; }
+  footer { margin-top: 56px; padding: 26px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  @media (max-width: 600px) { h1 { font-size: 1.8rem; } .hero img { width: 88px; height: 88px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <img src="../icona.png" alt="CiArpeConnect icon">
+    <div>
+      <h1>CiArpeConnect 2.2 Beta<small>Receiver, waterfall, digital decoders and offline translation for SDRplay radios – Windows 10/11</small></h1>
+      <p class="lead">One program to tune, listen, identify and decode HF, VHF and UHF signals – utilities, hams, aircraft and ships – with translation that works without internet.</p>
+      <div class="buttons">
+        <a class="btn try" href="#trial">Free 14-day trial</a>
+        <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/39EUR" rel="noopener">Buy – 39 € with PayPal</a>
+      </div>
+      <p style="margin:14px 0 0;color:var(--muted)">39 € is about <b>US$ 42</b> (indicative; PayPal converts at its own rate on the day). <a href="../">Versione italiana</a></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 id="new">New in 2.2.2</h2>
+  <ul>
+    <li><b>Listening AGC for the headphones</b> (menu "Listening AGC (headphones)"): speech and signals at a steadier level, without the noise rising in the pauses. Decoders and recordings get the same audio as before.</li>
+    <li><b>New "Graphite and Amber" look</b> with an amber waterfall; clock, MP3, mode/AGC, cleaning and tuning now sit next to the S-meter.</li>
+    <li>More reliable decoder translations and decoder windows in English; RTTY: better automatic recognition of weak or fading signals, fewer false hits.</li>
+  </ul>
+  <p><img src="../img/main_window_2.2.2.png" alt="CiArpeConnect 2.2.2 main window" style="max-width:100%;border:1px solid var(--line);border-radius:8px"></p>
+  <p><img src="../img/vhf_uhf_2.2.2.png" alt="CiArpeConnect 2.2.2 VHF/UHF section" style="max-width:100%;border:1px solid var(--line);border-radius:8px"><br><small style="color:var(--muted)">Main window and VHF/UHF section (English interface, weak evening reception).</small></p>
+
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Two ways to receive</h3><p>RSPdx / RSPdx-R2 direct (SDRplay API 3.x), or any receiver running in SDRconnect through its WebSocket interface.</p></div>
+    <div class="card"><h3>Spectrum and waterfall</h3><p>Click-to-tune, zoom, adjustable speed, band scanner with SNR threshold, audio recording and short IQ captures.</p></div>
+    <div class="card"><h3>Frequency database</h3><p>EiBi, AOKI, HFCC and utility logs: shows what should be on the air at the current UTC time and the suggested mode.</p></div>
+    <div class="card"><h3>New: VHF / UHF</h3><p>ADS-B with aircraft map, AIS ships, ACARS and VDL2, FM RDS, DAB+, 433/868 MHz sensors. Clean FM and NFM listening.</p></div>
+    <div class="card"><h3>New: RTL-SDR dongles</h3><p>Experimental support for RTL2832U and RTL-SDR Blog V3/V4 (WinUSB driver via Zadig).</p></div>
+    <div class="card"><h3>Offline translation</h3><p>Decoded messages and speech translated with local models: nothing is sent to outside services.</p></div>
+  </div>
+
+  <h2>Decoders</h2>
+  <p>Confirmed by the author on real signals – HF:</p>
+  <div class="tags"><span>CW</span><span>RTTY</span><span>SITOR-B / NAVTEX</span><span>WEFAX</span><span>SSTV</span><span>FT4 / FT8</span><span>HFDL</span><span>STANAG 4285</span><span>ALE 2G</span><span>DSC</span><span>DRM</span><span>JS8</span><span>PSK31</span><span>WSPR</span></div>
+  <p style="margin-top:14px">VHF / UHF:</p>
+  <div class="tags"><span>ADS-B</span><span>AIS</span><span>ACARS VHF</span><span>VDL Mode 2</span><span>RDS</span><span>DAB+</span><span>RTL_433</span></div>
+  <p style="margin-top:14px">Experimental (included, not yet confirmed on real reception):</p>
+  <div class="tags exp"><span>PSK63</span><span>Olivia</span><span>MFSK16 / MFSK32</span><span>ARQ-E / E3</span><span>DSD-FME digital voice</span><span>DSC ch70</span><span>406 MHz beacons</span><span>Radiosondes</span><span>APRS</span><span>POCSAG / FLEX</span><span>Meteor-M LRPT</span><span>RTL-SDR dongles</span></div>
+
+  <h2 id="video">Video</h2>
+  <p><a href="https://youtu.be/YB4zjcv9KR4" rel="noopener">90-second presentation on YouTube</a>. CiArpeConnect and CiArpeSDS (the program for the Uniden SDS200 scanner) are also shown together on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>Windows 10 or 11, 64-bit; 8 GB RAM and 12 GB free disk space recommended.</li>
+    <li>SDRplay receiver: RSPdx / RSPdx-R2 direct (SDRplay API 3.x installed) or any SDRplay radio through SDRconnect. Experimental: RTL-SDR dongles.</li>
+    <li>Optional: a virtual audio cable (VB-CABLE) for external decoders.</li>
+  </ul>
+
+  <h2 id="trial">Free trial – download</h2>
+  <p>14 days with all features, no registration, no card. The setup is about 0.9 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
+  <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.2_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>SHA-256 codes to check the downloaded files (optional):</p>
+  <ul>
+      <li><code>CiArpeConnect_2.2.2_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">1c5853a994539cfa935d080187828e8408ba2a186dfd1fb890c493e36347b94c</code></li>
+      <li><code>CiArpeConnect_2.2.2_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">1c40a494a69db99855d735dd1caf3509169687f68b07aa980039ef0a7d39a78a</code></li>
+  </ul>
+
+  <h2 id="install">Installation step by step</h2>
+  <ol class="steps">
+    <li>Put <code>CiArpeConnect_2.2.2_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.2_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
+    <li>Follow the setup. No administrator rights are needed.</li>
+    <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>
+    <li>Start CiArpeConnect: the 14-day trial begins at the first start, with every feature.</li>
+  </ol>
+
+  <h2 id="price">Full licence</h2>
+  <p class="price">39 € <span class="usd">≈ US$ 42 (indicative)</span></p>
+  <ol class="steps">
+    <li>Pay with PayPal using the button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> inside the program. PayPal converts from your currency.</li>
+    <li>The <b>activation code</b> is emailed to your PayPal address, usually within one day.</li>
+    <li>In the program press <b>ACTIVATE</b>, enter the same email and paste the code.</li>
+    <li>Done: one-time payment, no subscription, no expiry. Activation works offline.</li>
+  </ol>
+  <p>Refund within 14 days of payment, no reason needed. <a href="../condizioni.html#english">Terms of sale and privacy</a>. Full instructions: <a href="../ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end).</p>
+
+  <h2>FAQ</h2>
+  <div class="grid">
+    <div class="card"><h3>Do I need internet?</h3><p>No to receive, decode, translate and activate. Internet is used to update the frequency database and propagation, and once to download the translation models.</p></div>
+    <div class="card"><h3>New PC?</h3><p>Reinstall the program and enter your email and code again: keep them safe.</p></div>
+    <div class="card"><h3>Is it a beta?</h3><p>Yes. The main functions are tested; some decoders are still experimental and are clearly marked.</p></div>
+    <div class="card"><h3>Does it transmit?</h3><p>No, CiArpeConnect is receive-only. Respect your country's laws on listening.</p></div>
+    <div class="card"><h3>SDRconnect version?</h3><p>1.0.10 or 1.0.12. With 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12).</p></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>CiArpeConnect – @CiArpe – <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a> – <a href="../condizioni.html#english">Terms and privacy</a> – <a href="../">Versione italiana</a></p>
+    <p>Beta software, provided without warranties beyond those required by law. SDRplay, SDRconnect and other trademarks belong to their owners; CiArpeConnect is not an SDRplay product and is not affiliated with SDRplay Ltd.
+    Third-party components (fldigi, WSJT-X, JS8Call, FFmpeg LGPL, OPUS-MT, Argos Translate, Whisper, Parakeet and others) are listed with their licences under the program's INFO button and in the <code>notices</code> folder.</p>
+  </div>
+</footer>
+</body>
+</html>

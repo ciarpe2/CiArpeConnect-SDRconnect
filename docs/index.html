@@ -61,11 +61,20 @@
         <a class="btn try" href="#download">Prova gratis 14 giorni</a>
         <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/39EUR" rel="noopener">Acquista – 39 € con PayPal</a>
       </div>
+      <p style="margin:14px 0 0;color:var(--muted)">39 € ≈ US$ 42 (indicativo) · <a href="en/" lang="en">English page</a></p>
     </div>
   </div>
 </header>
 
 <main class="wrap">
+  <h2 id="novita">Novità della 2.2.2</h2>
+  <ul>
+    <li><b>AGC di ascolto per le cuffie</b> (menu «AGC ascolto (cuffie)»): parole e segnali a un livello più regolare, senza il fruscio che sale nelle pause. Decoder e registrazioni ricevono l'audio come prima.</li>
+    <li><b>Nuovo aspetto «Grafite e Ambra»</b> con waterfall color ambra; orologio, MP3, modo/AGC, pulizia e sintonia ora stanno accanto allo S-meter.</li>
+    <li>Traduzioni dei decoder più affidabili e finestre dei decoder in inglese; RTTY: riconoscimento automatico migliore sui segnali deboli e meno falsi riconoscimenti.</li>
+  </ul>
+  <p><img src="img/main_window_2.2.2.png" alt="Finestra principale di CiArpeConnect 2.2.2" style="max-width:100%;border:1px solid var(--line);border-radius:8px"></p>
+
   <h2>Cosa fa</h2>
   <div class="grid">
     <div class="card"><h3>Due modi di ricevere</h3><p>RSPdx / RSPdx-R2 in collegamento diretto (API SDRplay) oppure qualsiasi ricevitore gestito da SDRconnect tramite WebSocket.</p></div>
@@ -100,15 +109,15 @@
   <h2 id="download">Prova gratuita</h2>
   <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 0,9 GB, in 2 file da tenere nella stessa cartella. I modelli per voce e traduzione (circa 4,2 GB) si scaricano dal programma solo se usi la traduzione.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Scarica i 2 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.1_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.2_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.1_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">05afd8dee458289b1a65326f5c2069240ab8710f9dfc3c6e7cf92f7dfc96eff7</code></li>
-      <li><code>CiArpeConnect_2.2.1_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">e7b66de53dc061e1ade3af7178a945e2b3b25bfa6cbb744342690c52e3b3fae1</code></li>
+      <li><code>CiArpeConnect_2.2.2_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">1c5853a994539cfa935d080187828e8408ba2a186dfd1fb890c493e36347b94c</code></li>
+      <li><code>CiArpeConnect_2.2.2_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">1c40a494a69db99855d735dd1caf3509169687f68b07aa980039ef0a7d39a78a</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
-  <p class="price">39 €</p>
+  <p class="price">39 € <span style="font-size:1.1rem;color:var(--muted);font-weight:400">≈ US$ 42 (indicativo, PayPal converte al cambio del giorno)</span></p>
   <ol class="steps">
     <li>Paga con PayPal dal pulsante qui sopra, oppure dal pulsante <b>ATTIVA → ACQUISTA CON PAYPAL</b> dentro il programma.</li>
     <li>Ricevi il <b>codice di attivazione</b> all'email del tuo conto PayPal, di solito entro un giorno.</li>
@@ -123,7 +132,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.1_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.2_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -140,15 +149,16 @@
 
   <section lang="en">
   <h2>In English</h2>
+  <p><b>Full English page with installation, trial and price: <a href="en/">CiArpeConnect in English</a>.</b></p>
   <p>CiArpeConnect 2.2 Beta is a Windows receiver, decoder and offline translator for SDRplay radios: RSPdx / RSPdx-R2 direct (SDRplay API 3.x) or any receiver through SDRconnect. New in 2.2: a VHF/UHF section and experimental RTL-SDR dongle support (WinUSB driver via Zadig).
   Spectrum and waterfall, a frequency database (EiBi, AOKI, HFCC, utility logs) showing what is on the air now, a band scanner, noise reduction and HF propagation.</p>
   <p><b>Decoders confirmed on real signals:</b> CW, RTTY, SITOR-B / NAVTEX, WEFAX, SSTV, FT4 / FT8, HFDL, STANAG 4285, ALE 2G, DSC, DRM, JS8, PSK31, WSPR; VHF/UHF: ADS-B, AIS, ACARS VHF, VDL Mode 2, FM RDS, DAB+, RTL_433.
   <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/YB4zjcv9KR4" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.1_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.1: main window fully in English.</p>
-  <p><b>Full licence – 39 EUR:</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.1_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.2_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.2: listening AGC for the headphones, the "Graphite and Amber" look with an amber waterfall, better RTTY recognition.</p>
+  <p><b>Full licence – 39 EUR (about US$ 42, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.2_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p><b>Using SDRconnect?</b> Versions 1.0.10 and 1.0.12 work. With SDRconnect 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12). Keep <i>WebSocket TLS and authentication</i> <b>off</b> in SDRconnect.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>
