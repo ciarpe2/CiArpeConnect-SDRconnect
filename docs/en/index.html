@@ -69,7 +69,14 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.2</h2>
+  <h2 id="new">New in 2.2.3</h2>
+  <ul>
+    <li><b>More careful signal analysis</b>: look-alike signals (HNG-FEC, SELCAL, voice, MIL-STD-110A, SSTV, multi-channel FSK) are no longer mistaken for RTTY, CW or fax.</li>
+    <li>When the proof is not complete yet, the program shows <b>"Probable: X"</b> instead of confirming; only the CW and fax decoders open from there.</li>
+    <li>The DWD RTTY test pattern (RYRY) is no longer taken for HNG-FEC; better fax recognition in noise.</li>
+    <li><small>Known limits: weak RTTY (about 8-11 dB) is shown as "Probable" only part of the time; fax and NAVTEX tested on recordings, not yet on live off-air signals.</small></li>
+  </ul>
+  <h3>New in 2.2.2</h3>
   <ul>
     <li><b>Listening AGC for the headphones</b> (menu "Listening AGC (headphones)"): speech and signals at a steadier level, without the noise rising in the pauses. Decoders and recordings get the same audio as before.</li>
     <li><b>New "Graphite and Amber" look</b> with an amber waterfall; clock, MP3, mode/AGC, cleaning and tuning now sit next to the S-meter.</li>
@@ -109,16 +116,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.9 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.2_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.3_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.2_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">1c5853a994539cfa935d080187828e8408ba2a186dfd1fb890c493e36347b94c</code></li>
-      <li><code>CiArpeConnect_2.2.2_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">1c40a494a69db99855d735dd1caf3509169687f68b07aa980039ef0a7d39a78a</code></li>
+      <li><code>CiArpeConnect_2.2.3_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">bb94a00284f21224f3988109a22ae8b148db2d525bbd2c3aceb4823e45dc99f3</code></li>
+      <li><code>CiArpeConnect_2.2.3_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">c05e85db1bec4a25062bbbcc1a44c9659778b5a0621d9d78ab08bbaf7904b1f3</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.2_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.2_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.3_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.3_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>
