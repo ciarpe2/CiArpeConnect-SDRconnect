@@ -9,7 +9,7 @@ Ricezione, waterfall, decoder digitali e traduzione offline per ricevitori SDRpl
 - Pagina del prodotto, istruzioni e acquisto: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
 - Download (2 file da tenere nella stessa cartella, circa 0,9 GB): https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest
 - Modelli voce e traduzione (circa 4,2 GB): li scarica il programma la prima volta che usi la traduzione.
-- Video di presentazione (in inglese, 1:27): https://youtu.be/YB4zjcv9KR4
+- Video di presentazione (in inglese, 1:56): https://youtu.be/So6AyEoxjWQ
 - CiArpeConnect e CiArpeSDS (programma per lo scanner Uniden SDS200) in un'unica pagina: https://www.criservizi.it/ciarpe/
 
 Prova gratuita di 14 giorni con tutte le funzioni. Licenza completa 39 EUR con PayPal: il codice
@@ -35,7 +35,7 @@ VHF/UHF (ADS-B, AIS, ACARS, VDL2, RDS, DAB+) and experimental RTL-SDR dongle sup
 - Product page in English (installation, trial, price): https://ciarpe2.github.io/CiArpeConnect-SDRconnect/en/
 - Download (2 files to keep in the same folder, about 0.9 GB): https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest
 - Voice and translation models (about 4.2 GB): the program downloads them the first time you use translation.
-- Presentation video (1:27): https://youtu.be/YB4zjcv9KR4
+- Presentation video (1:56): https://youtu.be/So6AyEoxjWQ
 - CiArpeConnect and CiArpeSDS (software for the Uniden SDS200 scanner) on one page: https://www.criservizi.it/ciarpe/
 
 Free 14-day trial with all features. Full licence 39 EUR (about US$ 42, indicative) via PayPal: the activation code is emailed
