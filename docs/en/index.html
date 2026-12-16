@@ -69,10 +69,17 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.4</h2>
+  <h2 id="new">New in 2.2.5</h2>
+  <ul>
+    <li><b>Digital TV DVB-T2 – EXPERIMENTAL, on trial</b>: for now only the <b>Rai Mux B configuration (UHF 40)</b>; other DVB-T2 transmissions are reported as not supported. <b>HEVC</b> video through the Windows decoder.</li>
+    <li><small>DVB-T2 limits: it needs a <b>very fast PC</b> (on the 4-thread development PC about 3 frames out of 4 are skipped and picture and sound stutter; not yet tried on a faster PC); HEVC video needs Microsoft "HEVC Video Extensions", otherwise you get sound only, with a warning; live tests were short only.</small></li>
+    <li>Duplicate channel numbers handled like a TV set (850 and up); frequency catalogue updated.</li>
+    <li><b>FSK analysis</b>: the analyser shows the coding recognised from the measured parameters, with a preview (e.g. synchronous ITA2/ASCII, ARQ-E3, ARQ-M2/M4, SITOR-A, POL-ARQ, SI-FEC, ARQ-N). <small>This is recognition with a preview, not new decoders, and it is not validated: tested only on public recordings and synthetic signals, never live.</small></li>
+  </ul>
+  <h3>New in 2.2.4</h3>
   <ul>
     <li><b>Digital TV DVB-T – EXPERIMENTAL</b>: channel list by number like a TV set, remote control, full screen, recording. It opens from the TV logo beside the language flags or from the VHF/UHF section.</li>
-    <li><small>TV limits: DVB-T only, no DVB-T2 (e.g. Rai Mux B); HEVC/UHD video is not played (those channels give sound only); it needs a recent PC (4+ cores) and a good signal: on 2-core PCs or with a weak signal, picture and sound break up.</small></li>
+    <li><small>DVB-T TV limits: it needs a recent PC (4+ cores) and a good signal: on 2-core PCs or with a weak signal, picture and sound break up.</small></li>
     <li><b>SDS200-style front panel</b> with a tuning knob (new default look; the classic one stays in Settings &gt; Interface).</li>
     <li><b>Sharper audio filters</b> for USB, LSB, AM and CW with the direct RSPdx; the headphone automatic volume no longer keeps continuous signals too low and the MP3 records what you hear.</li>
     <li>CW decoder that leaves a steady carrier for the station keying Morse; FSK analysis with the known variants, a time limit and a final report; red "ENCRYPTED" / "PROBABLY ENCRYPTED" banners in RTTY, STANAG, SITOR-B, ARQ-E and PACTOR.</li>
@@ -127,16 +134,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.9 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.4_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.5_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.4_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">ad5cbfe7dca7a73acea7bcdf763e73cdda526b930b5af96dbcfc36730866f839</code></li>
-      <li><code>CiArpeConnect_2.2.4_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">123a4c965ae87e25f8980d0f6737f9edf06ccd3d4e3051bc27a44c1bd0c19fb9</code></li>
+      <li><code>CiArpeConnect_2.2.5_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2649996e881ba3e8a9fc31356f301b968f278465ab47760e24141b61ce3e364f</code></li>
+      <li><code>CiArpeConnect_2.2.5_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">8961e1ff9348dce8a86ca4087b0fde2dc9401a1049fd7b616b4e831abe470290</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.4_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.4_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.5_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.5_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>
