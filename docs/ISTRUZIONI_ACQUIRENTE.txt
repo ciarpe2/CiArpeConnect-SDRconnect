@@ -14,12 +14,12 @@ CiArpeConnect 2.2 Beta - Installazione, prova gratuita e attivazione
 Pagina ufficiale: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
 File: https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest (sezione Assets)
 Il programma di installazione e' composto da 2 file che devono stare NELLA STESSA CARTELLA:
-  CiArpeConnect_2.2.4_Beta_Setup.exe
-  CiArpeConnect_2.2.4_Beta_Setup-1.bin
+  CiArpeConnect_2.2.6_Beta_Setup.exe
+  CiArpeConnect_2.2.6_Beta_Setup-1.bin
 Se ne manca uno l'installazione si ferma chiedendo il "disco" successivo.
 I modelli per voce e traduzione (circa 4,2 GB) non sono nel setup: alla prima TRADUZIONE
 LIVE o traduzione nei decoder il programma propone di scaricarli da GitHub e li verifica.
-Chi aggiorna da una 2.2 precedente (2.2.0-2.2.3) li ha gia'. Tutto il resto funziona anche senza.
+Chi aggiorna da una 2.2 precedente (2.2.0-2.2.5) li ha gia'. Tutto il resto funziona anche senza.
 Controllo facoltativo dell'integrita': i codici SHA-256 dei 2 file sono pubblicati nella
 pagina di download. In PowerShell:  Get-FileHash nomefile
 
@@ -42,10 +42,10 @@ Il titolo della finestra mostra i giorni che restano.
 Per iniziare: apri AUDIO ENGINE, scegli "RSPdx diretto" oppure "SDRconnect", seleziona
 l'ingresso d'antenna e premi AVVIA. Il pulsante INFO apre la guida completa.
 
-5. ACQUISTO E ATTIVAZIONE (licenza completa: 39 EUR)
+5. ACQUISTO E ATTIVAZIONE (licenza completa: 47 EUR)
 a) Nel programma premi ATTIVA (accanto a INFO) e poi "ACQUISTA CON PAYPAL",
-   oppure apri: https://www.paypal.com/paypalme/CiArpeConnect/39EUR
-b) Paga 39,00 EUR con PayPal.
+   oppure apri: https://www.paypal.com/paypalme/CiArpeConnect/47EUR
+b) Paga 47,00 EUR con PayPal.
 c) Riceverai il codice di attivazione all'indirizzo email del tuo conto PayPal,
    di solito entro un giorno. Se usi un'altra email, scrivilo a ciarpeservizio@gmail.com.
 d) Premi ATTIVA, scrivi la stessa email e incolla il codice (copialo tutto).
@@ -75,12 +75,12 @@ receiver (RSPdx/RSPdx-R2 direct with SDRplay API 3.x, or any receiver through SD
 SDRconnect WebSocket link).
 Download (about 0.9 GB): keep the 2 setup files (.exe and -1.bin) in the same folder.
 Voice and translation models (about 4.2 GB) are downloaded by the program the first
-time you use translation; upgrades from an earlier 2.2 (2.2.0-2.2.3) keep the models already installed.
+time you use translation; upgrades from an earlier 2.2 (2.2.0-2.2.5) keep the models already installed.
 Install: double-click the .exe. Windows may show "Windows protected your PC" / "Unknown
 publisher" because the program has no paid code-signing certificate. Click "More info",
 check the file name, then "Run anyway". No administrator rights are needed.
 Trial: 14 days, all features.
-Buy (39 EUR): ACTIVATE > "BUY WITH PAYPAL" or https://www.paypal.com/paypalme/CiArpeConnect/39EUR.
+Buy (47 EUR): ACTIVATE > "BUY WITH PAYPAL" or https://www.paypal.com/paypalme/CiArpeConnect/47EUR.
 The activation code is sent to your PayPal email, usually within one day. Press ACTIVATE,
 enter the same email and paste the code; it works offline and never expires.
 Support: ciarpeservizio@gmail.com. BETA software; receive-only; trademarks belong to

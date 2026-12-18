@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CiArpeConnect – ricezione e decodifica per SDRplay</title>
-<meta name="description" content="CiArpeConnect 2.2 Beta: ricezione HF e VHF/UHF, waterfall, decoder digitali (ADS-B, AIS, ACARS, DRM, FT8...) e traduzione offline per ricevitori SDRplay. Prova gratuita 14 giorni, licenza 39 EUR.">
+<meta name="description" content="CiArpeConnect 2.2 Beta: ricezione HF e VHF/UHF, waterfall, decoder digitali (ADS-B, AIS, ACARS, DRM, FT8...) e traduzione offline per ricevitori SDRplay. Prova gratuita 14 giorni, licenza 47 EUR.">
 <link rel="icon" href="favicon.png">
 <style>
   /* Pagina statica autonoma: nessuno script o servizio esterno. */
@@ -59,15 +59,25 @@
       <p class="lead">Un unico programma per sintonizzare, ascoltare, riconoscere e decodificare i segnali HF, VHF e UHF – dalle utility ai radioamatori, dagli aerei alle navi – con traduzione in italiano che funziona senza internet.</p>
       <div class="buttons">
         <a class="btn try" href="#download">Prova gratis 14 giorni</a>
-        <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/39EUR" rel="noopener">Acquista – 39 € con PayPal</a>
+        <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/47EUR" rel="noopener">Acquista – 47 € con PayPal</a>
       </div>
-      <p style="margin:14px 0 0;color:var(--muted)">39 € ≈ US$ 42 (indicativo) · <a href="en/" lang="en">English page</a></p>
+      <p style="margin:14px 0 0;color:var(--muted)">47 € ≈ US$ 51 (indicativo) · <a href="en/" lang="en">English page</a></p>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <h2 id="novita">Novità della 2.2.5</h2>
+  <h2 id="novita">Novità della 2.2.6</h2>
+  <ul>
+    <li>Finestre dei decoder più strette e menu <b>DECODER HF</b> più compatto (4 colonne); tolti dai menu i modi non più in onda (PACTOR-I, JT9, Throb, THOR, DominoEX).</li>
+    <li>L'intestazione dei decoder mostra la <b>frequenza vera</b> del ricevitore e la segue mentre il decoder lavora.</li>
+    <li><b>CW</b>: passando da USB a CW (e ritorno) con i tasti di modo la sintonia si sposta di 700 Hz, così la stazione sentita in USB resta nel filtro CW da 500 Hz.</li>
+    <li><b>JS8</b>: JS8Call parte ridotto a icona e non chiede più le impostazioni. <small>Provato sulla copia di sviluppo, non ancora dal vivo nel programma installato. WSPR-2 e JS8 validati dal vivo il 17/12.</small></li>
+    <li>Finestra principale: tolta la riga REC/STOP sotto l'orologio (REC resta sul tastierino), tasto CABLE sotto le bandierine.</li>
+    <li><b>Analisi FSK</b>: profili «Solo ...» per restare su un sistema (DSC e selcall CCIR 493, packet AX.25, F06) e avviso di trasmettitore a riposo; i sistemi non più in onda non vengono più proposti nella ricerca automatica. <small>Riconosce e legge in anteprima: non è un decoder. Lo stato «non più in onda» viene da sigidwiki, non verificato da noi.</small></li>
+    <li><b>Prezzo</b>: licenza completa <b>47 €</b> (prima 39). Le licenze già attive restano valide.</li>
+  </ul>
+  <h3>Novità della 2.2.5</h3>
   <ul>
     <li><b>TV digitale DVB-T2 – SPERIMENTALE, in prova</b>: per ora solo la configurazione del <b>Rai Mux B (UHF 40)</b>; le altre trasmissioni DVB-T2 sono indicate come non supportate. Video <b>HEVC</b> tramite il decoder di Windows.</li>
     <li><small>Limiti del DVB-T2: serve un <b>PC molto veloce</b> (sul PC di sviluppo a 4 thread circa 3 trame su 4 vengono saltate e immagine e audio vanno a scatti; non ancora provato su un PC più potente); il video HEVC richiede l'estensione Microsoft «HEVC Video Extensions», altrimenti si sente solo l'audio, con un avviso; prove dal vivo solo brevi.</small></li>
@@ -135,15 +145,15 @@
   <h2 id="download">Prova gratuita</h2>
   <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 0,9 GB, in 2 file da tenere nella stessa cartella. I modelli per voce e traduzione (circa 4,2 GB) si scaricano dal programma solo se usi la traduzione.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Scarica i 2 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.5_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.6_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.5_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2649996e881ba3e8a9fc31356f301b968f278465ab47760e24141b61ce3e364f</code></li>
-      <li><code>CiArpeConnect_2.2.5_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">8961e1ff9348dce8a86ca4087b0fde2dc9401a1049fd7b616b4e831abe470290</code></li>
+      <li><code>CiArpeConnect_2.2.6_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">d7a0283389501e96c561c3b57992d973c43e22de982da21623159f5b420272cb</code></li>
+      <li><code>CiArpeConnect_2.2.6_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">9fe169a3be0df1f20d910dd3eb2a03001069fdb28921a56f1201820669e5a33e</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
-  <p class="price">39 € <span style="font-size:1.1rem;color:var(--muted);font-weight:400">≈ US$ 42 (indicativo, PayPal converte al cambio del giorno)</span></p>
+  <p class="price">47 € <span style="font-size:1.1rem;color:var(--muted);font-weight:400">≈ US$ 51 (indicativo, PayPal converte al cambio del giorno)</span></p>
   <ol class="steps">
     <li>Paga con PayPal dal pulsante qui sopra, oppure dal pulsante <b>ATTIVA → ACQUISTA CON PAYPAL</b> dentro il programma.</li>
     <li>Ricevi il <b>codice di attivazione</b> all'email del tuo conto PayPal, di solito entro un giorno.</li>
@@ -158,7 +168,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.5_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.6_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -182,9 +192,9 @@
   <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/So6AyEoxjWQ" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.5_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
-  <p><b>Full licence – 39 EUR (about US$ 42, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.5_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.6_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
+  <p><b>Full licence – 47 EUR (about US$ 51, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.6_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p><b>Using SDRconnect?</b> Versions 1.0.10 and 1.0.12 work. With SDRconnect 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12). Keep <i>WebSocket TLS and authentication</i> <b>off</b> in SDRconnect.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>

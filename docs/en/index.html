@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CiArpeConnect – SDRplay receiver and decoder suite for Windows</title>
-<meta name="description" content="CiArpeConnect 2.2 Beta: HF and VHF/UHF reception, waterfall, digital decoders (ADS-B, AIS, ACARS, DRM, FT8...) and offline translation for SDRplay radios. Free 14-day trial, licence 39 EUR (about US$ 42).">
+<meta name="description" content="CiArpeConnect 2.2 Beta: HF and VHF/UHF reception, waterfall, digital decoders (ADS-B, AIS, ACARS, DRM, FT8...) and offline translation for SDRplay radios. Free 14-day trial, licence 47 EUR (about US$ 51).">
 <link rel="icon" href="../favicon.png">
 <style>
   /* Pagina statica autonoma: nessuno script o servizio esterno. */
@@ -61,15 +61,25 @@
       <p class="lead">One program to tune, listen, identify and decode HF, VHF and UHF signals – utilities, hams, aircraft and ships – with translation that works without internet.</p>
       <div class="buttons">
         <a class="btn try" href="#trial">Free 14-day trial</a>
-        <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/39EUR" rel="noopener">Buy – 39 € with PayPal</a>
+        <a class="btn buy" href="https://www.paypal.com/paypalme/CiArpeConnect/47EUR" rel="noopener">Buy – 47 € with PayPal</a>
       </div>
-      <p style="margin:14px 0 0;color:var(--muted)">39 € is about <b>US$ 42</b> (indicative; PayPal converts at its own rate on the day). <a href="../">Versione italiana</a></p>
+      <p style="margin:14px 0 0;color:var(--muted)">47 € is about <b>US$ 51</b> (indicative; PayPal converts at its own rate on the day). <a href="../">Versione italiana</a></p>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.5</h2>
+  <h2 id="new">New in 2.2.6</h2>
+  <ul>
+    <li>Narrower decoder windows and a more compact <b>HF DECODER</b> menu (4 columns); modes no longer on the air removed from the menus (PACTOR-I, JT9, Throb, THOR, DominoEX).</li>
+    <li>The decoder header shows the receiver's <b>real frequency</b> and follows it while the decoder runs.</li>
+    <li><b>CW</b>: switching USB to CW (and back) with the mode keys moves the dial by 700 Hz, so the station heard in USB stays inside the 500 Hz CW filter.</li>
+    <li><b>JS8</b>: JS8Call starts minimised and no longer asks for its settings. <small>Tested on the development copy, not yet live in the installed program. WSPR-2 and JS8 validated live on 17/12.</small></li>
+    <li>Main window: the REC/STOP line under the clock is gone (REC stays on the keypad), the CABLE key sits under the flags.</li>
+    <li><b>FSK analysis</b>: "Only ..." profiles to stay on one system (DSC and CCIR 493 selcall, AX.25 packet, F06) and an idle-transmitter notice; systems no longer on the air are no longer offered by the automatic search. <small>It recognises and previews: it is not a decoder. The "no longer on the air" status comes from sigidwiki, not verified by us.</small></li>
+    <li><b>Price</b>: full licence <b>47 €</b> (about US$ 51; was 39 €). Licences already active stay valid.</li>
+  </ul>
+  <h3>New in 2.2.5</h3>
   <ul>
     <li><b>Digital TV DVB-T2 – EXPERIMENTAL, on trial</b>: for now only the <b>Rai Mux B configuration (UHF 40)</b>; other DVB-T2 transmissions are reported as not supported. <b>HEVC</b> video through the Windows decoder.</li>
     <li><small>DVB-T2 limits: it needs a <b>very fast PC</b> (on the 4-thread development PC about 3 frames out of 4 are skipped and picture and sound stutter; not yet tried on a faster PC); HEVC video needs Microsoft "HEVC Video Extensions", otherwise you get sound only, with a warning; live tests were short only.</small></li>
@@ -134,16 +144,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.9 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.5_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.6_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.5_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2649996e881ba3e8a9fc31356f301b968f278465ab47760e24141b61ce3e364f</code></li>
-      <li><code>CiArpeConnect_2.2.5_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">8961e1ff9348dce8a86ca4087b0fde2dc9401a1049fd7b616b4e831abe470290</code></li>
+      <li><code>CiArpeConnect_2.2.6_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">d7a0283389501e96c561c3b57992d973c43e22de982da21623159f5b420272cb</code></li>
+      <li><code>CiArpeConnect_2.2.6_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">9fe169a3be0df1f20d910dd3eb2a03001069fdb28921a56f1201820669e5a33e</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.5_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.5_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.6_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.6_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>
@@ -151,7 +161,7 @@
   </ol>
 
   <h2 id="price">Full licence</h2>
-  <p class="price">39 € <span class="usd">≈ US$ 42 (indicative)</span></p>
+  <p class="price">47 € <span class="usd">≈ US$ 51 (indicative)</span></p>
   <ol class="steps">
     <li>Pay with PayPal using the button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> inside the program. PayPal converts from your currency.</li>
     <li>The <b>activation code</b> is emailed to your PayPal address, usually within one day.</li>
