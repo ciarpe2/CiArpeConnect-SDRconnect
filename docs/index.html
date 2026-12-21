@@ -67,9 +67,17 @@
 </header>
 
 <main class="wrap">
-  <h2 id="novita">Novità della 2.2.7</h2>
+  <h2 id="novita">Novità della 2.2.8 – TV digitale come un decoder</h2>
   <ul>
-    <li><b>TV digitale più fluida, come un televisore</b>: le immagini escono a ritmo fisso (50 al secondo per i programmi normali) e il video segue l'audio, così labbra e voce restano insieme. I canali HEVC (Mux B) si vedono con l'estensione Microsoft «HEVC Video Extensions». Sotto il video una riga mostra immagini al secondo, pause e immagini saltate. <small>Sperimentale, serve un PC veloce; quando un canale non si vede di solito è la ricezione. Registrazione in MP4 e guida programmi sono in preparazione.</small></li>
+    <li><b>Barra come un decoder</b>: a ogni cambio canale compaiono per 10 secondi numero e nome del canale, programma in onda con avanzamento, programma successivo e orologio (da 3 a 30 s con «Barra s»).</li>
+    <li><b>Guida dei programmi</b> (pulsante GUIDA): i programmi della giornata per ogni canale, letti dal segnale.</li>
+    <li><b>Registrazione programmata dalla guida</b>: parte 1 minuto prima e si ferma 2 minuti dopo la fine, anche senza aprire la finestra TV, purché CiArpeConnect sia acceso. Le registrazioni sono file <b>MP4</b> senza ricodifica.</li>
+    <li>Al posto dello schermo nero compare il <b>motivo</b>: nessun segnale, segnale debole con consigli su antenna e LNA, canale senza video.</li>
+    <li><small>Sperimentale, serve un PC veloce; nessun logo dei canali (il segnale non lo trasmette); registrazioni solo con il PC acceso e non in sospensione, un solo ricevitore. Non ancora provati dal vivo: avviso con segnale davvero debole, guida sul Mux B DVB-T2, registrazione lunga.</small></li>
+  </ul>
+  <h3>Novità della 2.2.7</h3>
+  <ul>
+    <li><b>TV digitale più fluida, come un televisore</b>: le immagini escono a ritmo fisso (50 al secondo per i programmi normali) e il video segue l'audio, così labbra e voce restano insieme. I canali HEVC (Mux B) si vedono con l'estensione Microsoft «HEVC Video Extensions». Sotto il video una riga mostra immagini al secondo, pause e immagini saltate. <small>Sperimentale, serve un PC veloce; quando un canale non si vede di solito è la ricezione.</small></li>
     <li><b>RSPdx</b>: il filtro onde medie/FM viene confermato 2 secondi dopo l'avvio, così non si sentono più radio commerciali «fantasma» fuori dalla loro banda. <small>Una verifica dal vivo.</small></li>
     <li>La finestra «Aerei e decoder» si apre sempre piccola, mai a schermo intero.</li>
     <li><b>Fax meteo</b>: per una stazione fax in USB il pannello scrive «manopola giusta per fax USB» invece di uno scarto in kHz che sembrava un errore.</li>
@@ -152,11 +160,11 @@
   <h2 id="download">Prova gratuita</h2>
   <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 0,9 GB, in 2 file da tenere nella stessa cartella. I modelli per voce e traduzione (circa 4,2 GB) si scaricano dal programma solo se usi la traduzione.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Scarica i 2 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.7_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.8_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.7_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2f8a0f8ea1b72a9797ee5f44fd2dc0a46ec7ecd92bb7ba5ab8b3ab5efde5d802</code></li>
-      <li><code>CiArpeConnect_2.2.7_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">efb04bd5312cd582d0ded7d3515cc5de1bf1622eab80ce798ac0277f52c239f5</code></li>
+      <li><code>CiArpeConnect_2.2.8_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">d1f7f28fb088f5200f3d4d6c2e6bf3ecbd65d97a9147b9a5553c81a9cee14e14</code></li>
+      <li><code>CiArpeConnect_2.2.8_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">4ae45d1e727aaf0fbe39e9726e6a9bf8fc9e9ed16b17338d17d191951d091a23</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
@@ -175,7 +183,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.7_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.8_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -199,9 +207,9 @@
   <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/So6AyEoxjWQ" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.7_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.8_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
   <p><b>Full licence – 47 EUR (about US$ 51, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.7_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.8_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p><b>Using SDRconnect?</b> Versions 1.0.10 and 1.0.12 work. With SDRconnect 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12). Keep <i>WebSocket TLS and authentication</i> <b>off</b> in SDRconnect.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>

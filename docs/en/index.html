@@ -69,9 +69,17 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.7</h2>
+  <h2 id="new">New in 2.2.8 – digital TV like a set-top box</h2>
   <ul>
-    <li><b>Smoother digital TV, like a television set</b>: pictures are shown at a steady rate (50 per second for normal programmes) and the video follows the audio, so lips and voice stay together. HEVC channels (Mux B) show a picture with the Microsoft "HEVC Video Extensions". A line under the video shows pictures per second, pauses and skipped pictures. <small>Experimental, needs a fast PC; a channel that does not show is usually a reception issue. MP4 recording and a programme guide are in preparation.</small></li>
+    <li><b>Set-top-box style bar</b>: on every channel change the channel number and name, the programme on air with its progress, the next programme and a clock appear for 10 seconds (3 to 30 s with "Bar s").</li>
+    <li><b>Programme guide</b> (GUIDE button): the day's programmes for every channel, read from the signal.</li>
+    <li><b>Scheduled recording from the guide</b>: it starts 1 minute early and stops 2 minutes after the end, even without opening the TV window, as long as CiArpeConnect is running. Recordings are <b>MP4</b> files without re-encoding.</li>
+    <li>Instead of a black screen the <b>reason</b> is shown: no signal, weak signal with antenna and LNA advice, channel without video.</li>
+    <li><small>Experimental, needs a fast PC; no channel logos (not in the signal); recordings only while the PC is on and awake, one tuner. Not yet tried live: the warning with a really weak signal, the guide on Mux B DVB-T2, a long recording.</small></li>
+  </ul>
+  <h3>New in 2.2.7</h3>
+  <ul>
+    <li><b>Smoother digital TV, like a television set</b>: pictures are shown at a steady rate (50 per second for normal programmes) and the video follows the audio, so lips and voice stay together. HEVC channels (Mux B) show a picture with the Microsoft "HEVC Video Extensions". A line under the video shows pictures per second, pauses and skipped pictures. <small>Experimental, needs a fast PC; a channel that does not show is usually a reception issue.</small></li>
     <li><b>RSPdx</b>: the medium-wave/FM filter is confirmed 2 seconds after start, so no more "ghost" broadcast stations outside their band. <small>One live check.</small></li>
     <li>The "Aircraft and decoders" window always opens small, never full screen.</li>
     <li><b>Weather fax</b>: for a fax station received in USB the panel says "dial right for USB fax" instead of a kHz offset that looked like an error.</li>
@@ -151,16 +159,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.9 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.7_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.8_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.7_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2f8a0f8ea1b72a9797ee5f44fd2dc0a46ec7ecd92bb7ba5ab8b3ab5efde5d802</code></li>
-      <li><code>CiArpeConnect_2.2.7_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">efb04bd5312cd582d0ded7d3515cc5de1bf1622eab80ce798ac0277f52c239f5</code></li>
+      <li><code>CiArpeConnect_2.2.8_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">d1f7f28fb088f5200f3d4d6c2e6bf3ecbd65d97a9147b9a5553c81a9cee14e14</code></li>
+      <li><code>CiArpeConnect_2.2.8_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">4ae45d1e727aaf0fbe39e9726e6a9bf8fc9e9ed16b17338d17d191951d091a23</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.7_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.7_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.8_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.8_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>
