@@ -67,7 +67,21 @@
 </header>
 
 <main class="wrap">
-  <h2 id="novita">Novità della 2.2.9 – traduzione della voce anche in inglese</h2>
+  <h2 id="novita">Novità della 2.2.11 – radio FM con nome e testo RDS sul display</h2>
+  <ul>
+    <li><b>Radio FM senza distorsione</b>, con <b>nome della stazione, tipo di programma e testo RDS sul display</b>. I filtri FM e DAB dell'RSPdx si tolgono da soli quando ascolti quelle bande.</li>
+    <li><b>Decoder VHF/UHF</b>: AVVIA in un secondo decoder ferma il primo e nessun decoder resta acceso di nascosto; stesso volume in cuffia con la finestra RDS aperta.</li>
+    <li><b>Alla riapertura</b> la radio ritrova anche filtro, zoom della cascata e riduzione del rumore.</li>
+    <li>POCSAG, radiosonde, DSC canale 70 e voce digitale leggono segnali più deboli e sopportano meglio il canale accanto occupato: <b>provato solo con segnali simulati, non dal vivo</b>.</li>
+    <li><b>Corretto l'avvio di PSK31/63, Olivia, MFSK</b> e degli altri modi ricevuti con fldigi, che su Windows con la virgola decimale (italiano, tedesco, francese…) si fermava con «could not convert string to float».</li>
+    <li><b>Traduzione nei decoder di testo</b>: parte subito, anche parola per parola; le parole con caratteri mancanti [?] restano come ricevute.</li>
+    <li><b>CW</b> con stazioni deboli: il tono non salta più sul rumore nelle pause e compaiono meno lettere false. <b>Riconoscimento dei segnali</b>: più ARQ-E e CW riconosciuti, meno falsi fax e falsi CW. Menu Profilo della finestra RTTY/FSK più corto.</li>
+    <li><small>Limiti: la qualità della radio FM è misurata su segnali di prova e su una registrazione vera; la decodifica PSK31/Olivia/MFSK dopo la correzione non è ancora stata vista dal vivo; traduzione, CW e riconoscimento sono provati con registrazioni e test automatici. L'analisi FSK riconosce e legge in anteprima, non è un decoder.</small></li>
+    <li><small>La 2.2.10 non è stata pubblicata: le sue novità sono comprese qui.</small></li>
+  </ul>
+  <h3>📡 Cerchiamo conferme dal vivo</h3>
+  <p>Ricevi <b>POCSAG/FLEX, radiosonde (RS41, DFM, M10, M20), DSC VHF canale 70 (156,525 MHz NFM), APRS (144,800 MHz NFM), voce digitale (DMR, D-STAR, YSF), radiofari di prova a 406 MHz o Meteor LRPT</b>? Mandaci una schermata del decoder con frequenza e modo, ricevitore, antenna e zona indicativa, <b>anche se il decoder non legge nulla</b>: ciarpeservizio@gmail.com. Copri il testo dei messaggi privati (POCSAG).</p>
+  <h3>Novità della 2.2.9 – traduzione della voce anche in inglese</h3>
   <ul>
     <li><b>Traduzione della voce anche in inglese</b>: in TRADUZIONE LIVE scegli «Traduci in» Italiano o Inglese, dalle 16 lingue della finestra.</li>
     <li><b>Manopola corretta da sola</b> per le stazioni digitali in elenco (RTTY, fax, NAVTEX…): centri il segnale a occhio e il programma porta la frequenza al valore giusto (si spegne dalle impostazioni).</li>
@@ -169,11 +183,11 @@
   <h2 id="download">Prova gratuita</h2>
   <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 0,9 GB, in 2 file da tenere nella stessa cartella. I modelli per voce e traduzione (circa 4,2 GB) si scaricano dal programma solo se usi la traduzione.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Scarica i 2 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.9_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.11_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.9_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">9ddb8d51ab8888557a4562019659b844dfb8f5b9b2ac32bcb7261aeffce1ea68</code></li>
-      <li><code>CiArpeConnect_2.2.9_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">3686c9079d26afbe9cc1f7438ff401fe8724eacc410a0be33c199c2c02278dad</code></li>
+      <li><code>CiArpeConnect_2.2.11_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">043a389f0b496e8a68fdad652200dcf6948e3a12bd2dd0babcc8618918c97404</code></li>
+      <li><code>CiArpeConnect_2.2.11_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">19da789d189016d66ad6fa9aaf212c96b44bc3f0844e0668c04dd663c2b873cd</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
@@ -192,7 +206,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.9_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.11_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -216,9 +230,9 @@
   <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/So6AyEoxjWQ" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.9_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.11_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.9 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
   <p><b>Full licence – 47 EUR (about US$ 51, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.9_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.11_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p><b>Using SDRconnect?</b> Versions 1.0.10 and 1.0.12 work. With SDRconnect 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12). Keep <i>WebSocket TLS and authentication</i> <b>off</b> in SDRconnect.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>

@@ -69,7 +69,21 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.9 – live voice translation into English too</h2>
+  <h2 id="new">New in 2.2.11 – FM radio with RDS name and text on the display</h2>
+  <ul>
+    <li><b>Broadcast FM without distortion</b>, with <b>station name, programme type and RDS text on the display</b>. The RSPdx FM and DAB notches are removed automatically while you listen to those bands.</li>
+    <li><b>VHF/UHF decoders</b>: START in a second decoder stops the first and no decoder stays on out of sight; same headphone volume with the RDS window open.</li>
+    <li><b>When you reopen the program</b> the radio also recovers filter, waterfall zoom and noise reduction.</li>
+    <li>POCSAG, radiosondes, DSC channel 70 and digital voice read weaker signals and cope better with a busy neighbour channel: <b>tested with simulated signals only, not on the air</b>.</li>
+    <li><b>Fixed the start of PSK31/63, Olivia, MFSK</b> and the other modes received with fldigi, which stopped with "could not convert string to float" on Windows with a decimal comma (Italian, German, French…).</li>
+    <li><b>Translation in the text decoders</b> starts at once, word by word if needed; words with missing characters [?] stay as received.</li>
+    <li><b>CW</b> with weak stations: the tone no longer jumps to the noise in the pauses and fewer false letters appear. <b>Signal recognition</b>: more ARQ-E and CW recognised, fewer false fax and false CW. Shorter Profile menu in the RTTY/FSK window.</li>
+    <li><small>Limits: FM quality was measured on test signals and one real recording; PSK31/Olivia/MFSK decoding after the fix has not been seen live yet; translation, CW and recognition were tested with recordings and automatic tests. FSK analysis recognises and previews, it is not a decoder.</small></li>
+    <li><small>2.2.10 was not published: its changes are included here.</small></li>
+  </ul>
+  <h3>📡 Live reports wanted</h3>
+  <p>Do you receive <b>POCSAG/FLEX, radiosondes (RS41, DFM, M10, M20), DSC VHF channel 70 (156.525 MHz NFM), APRS (144.800 MHz NFM), digital voice (DMR, D-STAR, YSF), 406 MHz test beacons or Meteor LRPT</b>? Please send us a screenshot of the decoder with frequency and mode, receiver, antenna and rough area, <b>even if the decoder reads nothing</b>: ciarpeservizio@gmail.com. Please hide the text of private messages (POCSAG).</p>
+  <h3>New in 2.2.9 – live voice translation into English too</h3>
   <ul>
     <li><b>Voice translation into English</b>: in LIVE TRANSLATION choose "Translate into" Italian or English, from the 16 languages of the window.</li>
     <li><b>Automatic dial correction</b> for listed digital stations (RTTY, fax, NAVTEX…): centre the signal by eye and the program moves the frequency to the right value (can be switched off in the settings).</li>
@@ -168,16 +182,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.9 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.9_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.11_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.9_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">9ddb8d51ab8888557a4562019659b844dfb8f5b9b2ac32bcb7261aeffce1ea68</code></li>
-      <li><code>CiArpeConnect_2.2.9_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">3686c9079d26afbe9cc1f7438ff401fe8724eacc410a0be33c199c2c02278dad</code></li>
+      <li><code>CiArpeConnect_2.2.11_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">043a389f0b496e8a68fdad652200dcf6948e3a12bd2dd0babcc8618918c97404</code></li>
+      <li><code>CiArpeConnect_2.2.11_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">19da789d189016d66ad6fa9aaf212c96b44bc3f0844e0668c04dd663c2b873cd</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.9_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.9_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.11_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.11_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>
