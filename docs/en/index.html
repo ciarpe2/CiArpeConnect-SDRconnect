@@ -69,7 +69,18 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.12 – the radio starts by itself, memory scan and “Near you”</h2>
+  <h2 id="new">New in 2.2.13 – TV recordings with sound, weather tables and experimental aircraft transcription</h2>
+  <ul>
+    <li><b>Digital TV: MP4 recordings now have sound</b> in the Windows player too (they were silent) and are created from disturbed recordings as well. MP4 files already made with 2.2.12 are not repaired: they usually play with sound in other players such as VLC.</li>
+    <li><b>Aircraft transcription – EXPERIMENTAL, available again</b>: in the box above the flight map. It is off: activate it there to download the model (137 MB). It understands <b>English only and can get words, numbers and callsigns wrong</b>. It knows more airlines, North American ones included, but it has not been tried on real American traffic yet. The model is not ours: it is SkyControl by srinath-exe, based on NVIDIA, licence CC BY 4.0 (credits in INFO, section 13).</li>
+    <li><b>Better translation of marine bulletins</b>; <b>coded weather tables</b> (wind, force, waves) are explained even with the language on AUTO.</li>
+    <li><b>Teleprinter</b>: box next to the translation, the text comes out one letter at a time; off at first. The text always stays on the last line.</li>
+    <li><b>Tuning on the display</b>: mouse wheel on a digit, or double click and type the frequency. Date and time at the top left.</li>
+    <li>The automatic frequency correction no longer moves the dial while you are already listening to another signal.</li>
+    <li><b>Guardian</b> (SETTINGS): when you switch it on, it writes on your PC a diary of reception problems; it changes nothing and sends nothing. Off at first.</li>
+    <li><small>Limits: the MP4 sound was checked in the Windows player; marine bulletins were tested live on RTTY, English to Italian, with the language chosen by hand. Coded tables, teleprinter, tuning on the display and guardian were tested on the PC, not yet for long on the air.</small></li>
+  </ul>
+  <h3>New in 2.2.12 – the radio starts by itself, memory scan and “Near you”</h3>
   <ul>
     <li><b>Digital TV as a decoder</b> (DVB-T, experimental): unchanged from 2.2.11.</li>
     <li><b>The radio starts by itself</b> when the program opens (switch it off in AUDIO ENGINE). <b>New look</b>; <b>DAB RADIO</b> button below the flags.</li>
@@ -80,7 +91,6 @@
     <li>Fixed the radio that stopped when going from VHF to UHF with low gain. Settings are also saved in a spare copy.</li>
     <li><b>Preview</b>: the program recognises and reads in preview STANAG 4285 (automatic speed), MIL-STD-188-110A and SITOR-A / AMTOR ARQ. Tested with recordings and simulated signals, <b>not yet on the air</b>. Text is readable only when it is in the clear: almost all military traffic is encrypted, and the program says so.</li>
     <li><b>Licence agreement</b> shown during setup: personal use only, not professional or commercial. Existing customers keep the terms of their purchase. Price unchanged, 47 EUR.</li>
-    <li><b>Flight transcription, in the works</b>: we are working on a new transcription of aircraft communications. For now it is on standby and is not included in this version; it will be released when it is accurate enough, with no date yet. If you used it in 2.2.11 with the CiArpeSDS flight package, you will not find it in this version. If you are interested, write to us: ciarpeservizio@gmail.com.</li>
     <li><small>Limits: automatic start and the VHF-UHF change were tested with a real RSPdx; memory scan, separate RF GAIN, squelch, OVERLOAD, NEAR YOU and the new look with automatic tests.</small></li>
   </ul>
   <h3>New in 2.2.11 – FM radio with RDS name and text on the display</h3>
@@ -196,16 +206,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.8 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.12_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.13_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.12_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">7cc8f401dbc11b067fd1a0b825302996fb76ade2e7c072755d644109be5b3127</code></li>
-      <li><code>CiArpeConnect_2.2.12_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">d86dbe9fc30d20727793100bace33c711a2723d618cca213abc8e99629a7a34b</code></li>
+      <li><code>CiArpeConnect_2.2.13_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">4eee4a85e1e399eb7b6d30af8dd70d72f1d8508abb4763f9c929c9453d91cc58</code></li>
+      <li><code>CiArpeConnect_2.2.13_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">7217927219ed0562f517d63f60f6fed929f0183a289ef3a4ffd43655b6723849</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.12_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.12_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.13_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.13_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>

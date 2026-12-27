@@ -67,7 +67,18 @@
 </header>
 
 <main class="wrap">
-  <h2 id="novita">Novità della 2.2.12 – la radio parte da sola, scansione delle memorie e «Vicino a te»</h2>
+  <h2 id="novita">Novità della 2.2.13 – registrazioni TV con l'audio, tabelle meteo e trascrizione aerei sperimentale</h2>
+  <ul>
+    <li><b>TV digitale: gli MP4 si sentono</b> anche con il lettore di Windows (prima restavano muti) e si creano anche da registrazioni disturbate. I filmati MP4 già creati con la 2.2.12 non si correggono da soli: in genere si sentono con altri lettori, per esempio VLC.</li>
+    <li><b>Trascrizione aerei – SPERIMENTALE, di nuovo disponibile</b>: nel riquadro sopra la mappa dei voli. È spenta: premi Attiva per scaricare il modello (137 MB). Capisce <b>solo l'inglese e può sbagliare</b> parole, numeri e sigle. Conosce più compagnie, anche nordamericane, ma su traffico americano vero non è ancora stata provata. Il modello non è nostro: è SkyControl di srinath-exe, su base NVIDIA, licenza CC BY 4.0 (crediti nel punto 13 di INFO).</li>
+    <li><b>Traduzione dei bollettini del mare</b> più corretta; le <b>tabelle meteo in codice</b> (vento, forza, onde) vengono spiegate anche con la lingua su AUTO.</li>
+    <li><b>Telescrivente</b>: casella accanto alla traduzione, il testo esce una lettera alla volta; spenta all'inizio. Il testo resta sempre sull'ultima riga.</li>
+    <li><b>Sintonia dal display</b>: rotella del mouse su una cifra, oppure doppio clic e scrivi la frequenza. Data e ora in alto a sinistra.</li>
+    <li>La correzione automatica della frequenza non sposta più la manopola se stai già ascoltando un altro segnale.</li>
+    <li><b>Guardiano</b> (IMPOSTAZIONI): se lo accendi scrive sul tuo PC un diario dei problemi di ricezione; non cambia nulla e non invia nulla. Spento all'inizio.</li>
+    <li><small>Limiti: l'audio degli MP4 è stato ascoltato nel lettore di Windows; i bollettini del mare sono provati dal vivo in RTTY, dall'inglese all'italiano, con la lingua scelta a mano. Tabelle in codice, telescrivente, sintonia dal display e guardiano sono provati sul PC, non ancora a lungo dal vivo.</small></li>
+  </ul>
+  <h3>Novità della 2.2.12 – la radio parte da sola, scansione delle memorie e «Vicino a te»</h3>
   <ul>
     <li><b>TV digitale come un decoder</b> (DVB-T, sperimentale): resta come nella 2.2.11.</li>
     <li><b>La radio parte da sola</b> all'apertura del programma (si toglie in AUDIO ENGINE). <b>Nuova grafica</b>; tasto <b>RADIO DAB</b> sotto le bandierine.</li>
@@ -78,7 +89,6 @@
     <li>Corretta la radio che si spegneva passando da VHF a UHF con guadagno basso. Preferenze salvate anche in una copia di riserva.</li>
     <li><b>In anteprima</b>: il programma riconosce e legge in anteprima STANAG 4285 (velocità trovata da sola), MIL-STD-188-110A e SITOR-A / AMTOR ARQ. Provati con registrazioni e segnali simulati, <b>non ancora dal vivo</b>. Il testo si legge solo se è in chiaro: quasi tutto il traffico militare è cifrato, e il programma lo dice.</li>
     <li><b>Licenza d'uso</b> mostrata durante l'installazione: uso personale, non professionale né commerciale. Chi ha già comprato mantiene le condizioni di allora. Prezzo invariato, 47 €.</li>
-    <li><b>Trascrizione dei voli, in lavorazione</b>: stiamo lavorando a una nuova trascrizione delle comunicazioni degli aerei. Per il momento è in standby e non è compresa in questa versione; uscirà quando sarà abbastanza precisa, senza una data. Chi nella 2.2.11 la usava con il pacchetto voli di CiArpeSDS non la troverà in questa versione. Se ti interessa, scrivici: ciarpeservizio@gmail.com.</li>
     <li><small>Limiti: avvio automatico e cambio VHF-UHF provati con un RSPdx vero; scansione memorie, RF GAIN separato, squelch, SATURO, VICINO A TE e nuova grafica provati con test automatici.</small></li>
   </ul>
   <h3>Novità della 2.2.11 – radio FM con nome e testo RDS sul display</h3>
@@ -197,11 +207,11 @@
   <h2 id="download">Prova gratuita</h2>
   <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 0,8 GB, in 2 file da tenere nella stessa cartella. I modelli per voce e traduzione (circa 4,2 GB) si scaricano dal programma solo se usi la traduzione.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Scarica i 2 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.12_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.13_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.12_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">7cc8f401dbc11b067fd1a0b825302996fb76ade2e7c072755d644109be5b3127</code></li>
-      <li><code>CiArpeConnect_2.2.12_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">d86dbe9fc30d20727793100bace33c711a2723d618cca213abc8e99629a7a34b</code></li>
+      <li><code>CiArpeConnect_2.2.13_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">4eee4a85e1e399eb7b6d30af8dd70d72f1d8508abb4763f9c929c9453d91cc58</code></li>
+      <li><code>CiArpeConnect_2.2.13_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">7217927219ed0562f517d63f60f6fed929f0183a289ef3a4ffd43655b6723849</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
@@ -220,7 +230,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.12_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.13_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -244,9 +254,9 @@
   <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/So6AyEoxjWQ" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.12_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.8 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.13_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.8 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
   <p><b>Full licence – 47 EUR (about US$ 51, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.12_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.13_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p><b>Using SDRconnect?</b> Versions 1.0.10 and 1.0.12 work. With SDRconnect 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12). Keep <i>WebSocket TLS and authentication</i> <b>off</b> in SDRconnect.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>
