@@ -69,7 +69,20 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.13 – TV recordings with sound, weather tables and experimental aircraft transcription</h2>
+  <h2 id="new">New in 2.2.14 – weak signals recognised too, more accurate frequencies and tuning</h2>
+  <ul>
+    <li><b>Weak signals are recognised too</b>: SSTV, SITOR, RTTY (off tune as well), weather fax, STANAG 4285 and MIL-STD-188-110A. Recognising is not decoding: with a weak signal the text or the picture may be incomplete or missing, and the window says so.</li>
+    <li><b>Card for unknown FSK signals</b>: it shows the measurements (speed, shift, duration) and says if you met them before. The list stays on your PC.</li>
+    <li><b>Russian Navy T-600</b> recognised by name: it is always encrypted, so there is no text.</li>
+    <li><b>Frequencies</b>: lists of the right season, chosen automatically; numbers stations, coast guards, VOLMET and fax with the right mode (USB instead of AM); AM and DRM no longer swapped.</li>
+    <li><b>HFDL and DSC</b>: the frequency you choose goes to the receiver at once and the dial no longer moves by itself.</li>
+    <li><b>Weather fax and SITOR</b>: correct centring when you tune to the centre of the signal. <b>RTTY</b>: the Utility 75/850 button always applies.</li>
+    <li>The analyzer listens to its own audio, without fast gain; an FSK signal is less easily mistaken for a weather fax.</li>
+    <li><b>ARQ-E and ARQ-E3</b> are no longer in the menus, because hardly anyone transmits them: if the analyzer finds one, the decoder still opens.</li>
+    <li><b>Digital TV</b> (DVB-T, experimental) and the experimental aircraft transcription are unchanged from 2.2.13. Price unchanged, 47 EUR; active licences stay valid.</li>
+    <li><small>Limits: these changes were tested on the PC and are not yet confirmed on the air; weak signals only on recordings with simulated interference.</small></li>
+  </ul>
+  <h3>New in 2.2.13 – TV recordings with sound, weather tables and experimental aircraft transcription</h3>
   <ul>
     <li><b>Digital TV: MP4 recordings now have sound</b> in the Windows player too (they were silent) and are created from disturbed recordings as well. MP4 files already made with 2.2.12 are not repaired: they usually play with sound in other players such as VLC.</li>
     <li><b>Aircraft transcription – EXPERIMENTAL, available again</b>: in the box above the flight map. It is off: activate it there to download the model (137 MB). It understands <b>English only and can get words, numbers and callsigns wrong</b>. It knows more airlines, North American ones included, but it has not been tried on real American traffic yet. The model is not ours: it is SkyControl by srinath-exe, based on NVIDIA, licence CC BY 4.0 (credits in INFO, section 13).</li>
@@ -206,16 +219,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.8 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.13_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.14_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.13_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">4eee4a85e1e399eb7b6d30af8dd70d72f1d8508abb4763f9c929c9453d91cc58</code></li>
-      <li><code>CiArpeConnect_2.2.13_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">7217927219ed0562f517d63f60f6fed929f0183a289ef3a4ffd43655b6723849</code></li>
+      <li><code>CiArpeConnect_2.2.14_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2928602a5642422f343b752e77163ad6757455898b5e7d28b3991815f8d20bd2</code></li>
+      <li><code>CiArpeConnect_2.2.14_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">acf4fdefb97b1ee6c02a9f9a090284c17f0451f85fa61cd7b484c83b2258358b</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.13_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.13_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.14_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.14_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12) and keep <i>WebSocket TLS and authentication</i> <b>off</b>.</li>

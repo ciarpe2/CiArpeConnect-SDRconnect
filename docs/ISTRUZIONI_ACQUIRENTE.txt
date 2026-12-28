@@ -14,8 +14,8 @@ CiArpeConnect 2.2 Beta - Installazione, prova gratuita e attivazione
 Pagina ufficiale: https://ciarpe2.github.io/CiArpeConnect-SDRconnect/
 File: https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest (sezione Assets)
 Il programma di installazione e' composto da 2 file che devono stare NELLA STESSA CARTELLA:
-  CiArpeConnect_2.2.13_Beta_Setup.exe
-  CiArpeConnect_2.2.13_Beta_Setup-1.bin
+  CiArpeConnect_2.2.14_Beta_Setup.exe
+  CiArpeConnect_2.2.14_Beta_Setup-1.bin
 Se ne manca uno l'installazione si ferma chiedendo il "disco" successivo.
 I modelli per voce e traduzione (circa 4,2 GB) non sono nel setup: alla prima TRADUZIONE
 LIVE o traduzione nei decoder il programma propone di scaricarli da GitHub e li verifica.
