@@ -69,7 +69,18 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.15 – no more closing during the licence check, direct RSP1A and RSP1B (experimental)</h2>
+  <h2 id="new">New in 2.2.16 – the main panel shows the decoder frequency, ADS-B and AIS windows in English</h2>
+  <ul>
+    <li><b>Clearer main panel</b>: while a VHF/UHF decoder is running (ACARS, VDL2, DSC, 406, ADS-B, AIS, DAB+, TV) it shows the decoder frequency, and the frequency and mode the radio returns to at STOP.</li>
+    <li><b>433 MHz sensors</b>: the waterfall zoom works again.</li>
+    <li><b>NAVTEX</b>: an unrelated station is no longer suggested.</li>
+    <li><b>ACARS and VDL2</b>: no more little squares in the ground station messages.</li>
+    <li><b>In English</b>: the ADS-B and AIS windows and the remaining NAVTEX texts are now translated. A few labels are still in Italian in the ACARS window and in one antenna entry.</li>
+    <li><b>RSP1B used directly (still EXPERIMENTAL)</b>: one user confirms on the air broadcast FM, 40 metres in LSB, NAVTEX, ADS-B, ACARS and AIS. The RSP1A is not confirmed yet; TV does not use them.</li>
+    <li><b>Digital TV</b> (DVB-T, experimental) and the experimental aircraft transcription are unchanged from 2.2.15. Price unchanged, 47 EUR; active licences stay valid.</li>
+    <li><small>The changes in this version were tested on a PC, not yet with a real receiver.</small></li>
+  </ul>
+  <h3>New in 2.2.15 – no more closing during the licence check, direct RSP1A and RSP1B (experimental)</h3>
   <ul>
     <li><b>The program no longer closes by itself</b> when the disk or Windows answers late during the check of the trial or of the licence. It could happen with an active licence too: if you use 2.2.14, please update.</li>
     <li>If the program freezes, a small log on your PC notes when and for how long (only times, durations and names of internal functions). It is not sent anywhere.</li>
@@ -230,16 +241,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.8 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.15_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.16_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.15_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">a9c746749dbbb50ee7f503097de747091a58b55ee6925ec87313ea7b85c1eede</code></li>
-      <li><code>CiArpeConnect_2.2.15_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">83ce961e5de985762762fa0870fde99c32853646f7fb6c5bab10f875a79746a8</code></li>
+      <li><code>CiArpeConnect_2.2.16_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2df20cdd04272fd35ce2e0312d0c34654978480bd5c5dea6b3c525388a170833</code></li>
+      <li><code>CiArpeConnect_2.2.16_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">084122ecb83ed8314586fa52c289ab5468d1f995b32a4b93d8e0fc6f15c70f6e</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.15_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.15_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.16_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.16_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx, RSP1A or RSP1B: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12), open <i>Preferences</i>, <b>switch on the WebSocket server</b> (port 5454), keep <i>WebSocket TLS and authentication</i> <b>off</b>, then start the receiver: CiArpeConnect can connect only while SDRconnect is playing.</li>
