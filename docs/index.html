@@ -67,7 +67,18 @@
 </header>
 
 <main class="wrap">
-  <h2 id="novita">Novità della 2.2.14 – riconosce anche i segnali deboli, frequenze e sintonia più precise</h2>
+  <h2 id="novita">Novità della 2.2.15 – niente più chiusure durante il controllo della licenza, RSP1A e RSP1B dirette (sperimentale)</h2>
+  <ul>
+    <li><b>Il programma non si chiude più da solo</b> se il disco o Windows rispondono in ritardo durante il controllo della prova o della licenza. Poteva succedere anche con la licenza attiva: se usi la 2.2.14, aggiorna.</li>
+    <li>Se il programma si blocca, un piccolo registro sul tuo PC annota quando e per quanto (solo orari, durate e nomi di funzioni interne). Non viene inviato.</li>
+    <li><b>Frequenza diretta</b>: i tasti MHz e kHz funzionano anche con il tastierino aperto e l'unità in uso si illumina.</li>
+    <li><b>RSP1A e RSP1B collegate direttamente, senza SDRconnect – SPERIMENTALE.</b> Un utente con una RSP1B ha confermato dal vivo radio FM, 40 metri in LSB, NAVTEX e ADS-B. Il resto è provato solo con un ricevitore simulato e la RSP1A non è ancora confermata. La TV non le usa.</li>
+    <li>L'ingresso diretto ora si chiama «SDRplay diretto (RSPdx, RSP1A/1B)»; con una sola antenna i tasti A/B/C sono grigi. Con gli altri modelli SDRplay il programma spiega come usare SDRconnect, compreso il server WebSocket.</li>
+    <li><b>In inglese</b>: tradotti il messaggio della prova, la finestra di attivazione, l'analizzatore e gli elenchi delle frequenze. Resta qualche scritta in italiano.</li>
+    <li>La <b>TV digitale</b> (DVB-T, sperimentale) e la trascrizione aerei sperimentale restano come nella 2.2.14. Prezzo invariato, 47 €; le licenze già attive restano valide.</li>
+    <li><small>Difetto noto: nella finestra dei sensori 433 MHz lo zoom della cascata non risponde.</small></li>
+  </ul>
+  <h3>Novità della 2.2.14 – riconosce anche i segnali deboli, frequenze e sintonia più precise</h3>
   <ul>
     <li><b>Riconosce anche segnali deboli</b>: SSTV, SITOR, RTTY (anche fuori sintonia), meteofax, STANAG 4285 e MIL-STD-188-110A. Riconoscere non vuol dire decodificare: con un segnale debole il testo o l'immagine possono uscire incompleti o non uscire, e la finestra lo dice.</li>
     <li><b>Scheda dei segnali FSK sconosciuti</b>: mostra le misure (velocità, shift, durata) e dice se li hai già incontrati. L'elenco resta sul tuo PC.</li>
@@ -188,7 +199,7 @@
 
   <h2>Cosa fa</h2>
   <div class="grid">
-    <div class="card"><h3>Due modi di ricevere</h3><p>RSPdx / RSPdx-R2 in collegamento diretto (API SDRplay) oppure qualsiasi ricevitore gestito da SDRconnect tramite WebSocket.</p></div>
+    <div class="card"><h3>Due modi di ricevere</h3><p>RSPdx / RSPdx-R2 in collegamento diretto (API SDRplay), RSP1A / RSP1B in diretto (sperimentale) oppure qualsiasi ricevitore gestito da SDRconnect tramite WebSocket.</p></div>
     <div class="card"><h3>Spettro e waterfall</h3><p>Sintonia con clic, zoom, velocità regolabile, scanner di banda con soglia SNR, registrazione audio e brevi catture IQ.</p></div>
     <div class="card"><h3>Database frequenze</h3><p>EiBi, AOKI, HFCC e log utility: mostra cosa è in onda all'ora UTC attuale e il modo consigliato.</p></div>
     <div class="card"><h3>Nuovo: VHF / UHF</h3><p>ADS-B con mappa degli aerei, AIS delle navi, ACARS e VDL2, RDS delle radio FM, DAB+, sensori 433/868 MHz. Ascolto FM e NFM pulito.</p></div>
@@ -213,18 +224,18 @@
   <h2>Requisiti</h2>
   <ul>
     <li>Windows 10 o 11 a 64 bit, consigliati 8 GB di RAM e 12 GB liberi su disco.</li>
-    <li>Ricevitore SDRplay: RSPdx / RSPdx-R2 (diretto, con API SDRplay 3.x) oppure tramite SDRconnect. Sperimentale: chiavette RTL-SDR.</li>
+    <li>Ricevitore SDRplay: RSPdx / RSPdx-R2 (diretto, con API SDRplay 3.x), RSP1A / RSP1B (diretto, sperimentale) oppure tramite SDRconnect. Sperimentale: chiavette RTL-SDR.</li>
     <li>Facoltativo: cavo audio virtuale (VB-CABLE) per decoder esterni.</li>
   </ul>
 
   <h2 id="download">Prova gratuita</h2>
   <p>14 giorni con tutte le funzioni, senza registrazione. Il setup è di circa 0,8 GB, in 2 file da tenere nella stessa cartella. I modelli per voce e traduzione (circa 4,2 GB) si scaricano dal programma solo se usi la traduzione.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Scarica i 2 file da GitHub</a></p>
-  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.14_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
+  <p>Nella pagina di GitHub scarica, nella sezione <b>Assets</b>, i due file <code>CiArpeConnect_2.2.15_Beta_Setup</code> (.exe e -1.bin), mettili nella stessa cartella e avvia il .exe.</p>
   <p>Codici SHA-256 per controllare i file scaricati (facoltativo):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.14_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2928602a5642422f343b752e77163ad6757455898b5e7d28b3991815f8d20bd2</code></li>
-      <li><code>CiArpeConnect_2.2.14_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">acf4fdefb97b1ee6c02a9f9a090284c17f0451f85fa61cd7b484c83b2258358b</code></li>
+      <li><code>CiArpeConnect_2.2.15_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">a9c746749dbbb50ee7f503097de747091a58b55ee6925ec87313ea7b85c1eede</code></li>
+      <li><code>CiArpeConnect_2.2.15_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">83ce961e5de985762762fa0870fde99c32853646f7fb6c5bab10f875a79746a8</code></li>
   </ul>
 
   <h2>Licenza completa</h2>
@@ -243,7 +254,7 @@
     Succede perché CiArpeConnect è distribuito da uno sviluppatore indipendente senza firma digitale a pagamento: non indica un virus.</p>
     <ol>
       <li>Clicca <b>Ulteriori informazioni</b>.</li>
-      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.14_Beta_Setup.exe</code> scaricato da questa pagina.</li>
+      <li>Controlla che il nome del file sia <code>CiArpeConnect_2.2.15_Beta_Setup.exe</code> scaricato da questa pagina.</li>
       <li>Clicca <b>Esegui comunque</b> e segui l'installazione (non servono permessi di amministratore).</li>
     </ol>
   </div>
@@ -261,15 +272,15 @@
   <section lang="en">
   <h2>In English</h2>
   <p><b>Full English page with installation, trial and price: <a href="en/">CiArpeConnect in English</a>.</b></p>
-  <p>CiArpeConnect 2.2 Beta is a Windows receiver, decoder and offline translator for SDRplay radios: RSPdx / RSPdx-R2 direct (SDRplay API 3.x) or any receiver through SDRconnect. New in 2.2: a VHF/UHF section and experimental RTL-SDR dongle support (WinUSB driver via Zadig).
+  <p>CiArpeConnect 2.2 Beta is a Windows receiver, decoder and offline translator for SDRplay radios: RSPdx / RSPdx-R2 direct (SDRplay API 3.x), RSP1A / RSP1B direct (experimental) or any receiver through SDRconnect. New in 2.2: a VHF/UHF section and experimental RTL-SDR dongle support (WinUSB driver via Zadig).
   Spectrum and waterfall, a frequency database (EiBi, AOKI, HFCC, utility logs) showing what is on the air now, a band scanner, noise reduction and HF propagation.</p>
   <p><b>Decoders confirmed on real signals:</b> CW, RTTY, SITOR-B / NAVTEX, WEFAX, SSTV, FT4 / FT8, HFDL, STANAG 4285, ALE 2G, DSC, DRM, JS8, PSK31, WSPR; VHF/UHF: ADS-B, AIS, ACARS VHF, VDL Mode 2, FM RDS, DAB+, RTL_433.
   <b>Experimental:</b> PSK63, Olivia, MFSK16 / MFSK32, ARQ-E / E3, DSD-FME digital voice, DSC ch70, 406 MHz beacons, radiosondes, APRS, POCSAG / FLEX, Meteor-M LRPT, RTL-SDR dongles.</p>
   <p><b>Video:</b> <a href="https://youtu.be/So6AyEoxjWQ" rel="noopener">90-second presentation on YouTube</a> · CiArpeConnect and CiArpeSDS on <a href="https://www.criservizi.it/ciarpe/" rel="noopener">one page</a>.</p>
   <p><b>Requirements:</b> Windows 10/11 64-bit, 8 GB RAM and 12 GB free disk recommended; optional virtual audio cable (VB-CABLE) for external decoders.</p>
-  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.14_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.8 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
+  <p><b>Free 14-day trial</b>, all features, no registration: from the <a href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">GitHub download page</a> get both <code>CiArpeConnect_2.2.15_Beta_Setup</code> files (.exe and -1.bin) under <b>Assets</b>, keep them in the same folder and run the .exe (about 0.8 GB; SHA-256 codes above). The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation. New in 2.2.4: experimental DVB-T digital TV (DVB-T only, no DVB-T2 or HEVC/UHD video; needs a recent PC and a good signal), SDS200-style front panel, sharper audio filters, "encrypted" banners in the decoders.</p>
   <p><b>Full licence – 47 EUR (about US$ 51, indicative):</b> pay with PayPal (button above, or <b>ACTIVATE → BUY WITH PAYPAL</b> in the program). The activation code is emailed to your PayPal address, usually within one day; press <b>ACTIVATE</b>, enter the same email and paste the code. It works offline and never expires. Refund within 14 days of payment, no reason needed.</p>
-  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.14_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
+  <p><b>Windows warning:</b> "Windows protected your PC" / "Unknown publisher" appears because the program has no paid code-signing certificate. Click <i>More info</i>, check the file name is <code>CiArpeConnect_2.2.15_Beta_Setup.exe</code>, then <i>Run anyway</i>. No administrator rights needed.
   Full instructions: <a href="ISTRUZIONI_ACQUIRENTE.txt">ISTRUZIONI_ACQUIRENTE.txt</a> (English section at the end). Terms and privacy: <a href="condizioni.html#english">English summary</a>.</p>
   <p><b>Using SDRconnect?</b> Versions 1.0.10 and 1.0.12 work. With SDRconnect 1.0.11 the AF volume slider has no effect (an SDRconnect bug fixed in 1.0.12). In SDRconnect open <i>Preferences</i>, <b>switch on the WebSocket server</b> (port 5454), keep <i>WebSocket TLS and authentication</i> <b>off</b>, then start the receiver: CiArpeConnect can connect only while SDRconnect is playing.</p>
   <p>Receive-only software. Support: <a href="mailto:ciarpeservizio@gmail.com">ciarpeservizio@gmail.com</a>.</p>

@@ -69,7 +69,18 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.14 – weak signals recognised too, more accurate frequencies and tuning</h2>
+  <h2 id="new">New in 2.2.15 – no more closing during the licence check, direct RSP1A and RSP1B (experimental)</h2>
+  <ul>
+    <li><b>The program no longer closes by itself</b> when the disk or Windows answers late during the check of the trial or of the licence. It could happen with an active licence too: if you use 2.2.14, please update.</li>
+    <li>If the program freezes, a small log on your PC notes when and for how long (only times, durations and names of internal functions). It is not sent anywhere.</li>
+    <li><b>Direct frequency</b>: the MHz and kHz buttons also work with the keypad open, and the unit in use lights up.</li>
+    <li><b>RSP1A and RSP1B connected directly, without SDRconnect – EXPERIMENTAL.</b> One user with an RSP1B confirmed broadcast FM, 40 metres in LSB, NAVTEX and ADS-B on the air. The rest was tested with a simulated receiver only, and the RSP1A is not confirmed yet. TV does not use them.</li>
+    <li>The direct input is now called "SDRplay diretto (RSPdx, RSP1A/1B)"; with a single antenna input the A/B/C buttons are greyed out. With other SDRplay models the program explains how to use SDRconnect, including its WebSocket server.</li>
+    <li><b>In English</b>: the trial message, the activation window, the analyzer and the frequency lists are now translated. A few labels are still in Italian.</li>
+    <li><b>Digital TV</b> (DVB-T, experimental) and the experimental aircraft transcription are unchanged from 2.2.14. Price unchanged, 47 EUR; active licences stay valid.</li>
+    <li><small>Known problem: in the 433 MHz sensor window the waterfall zoom does not respond.</small></li>
+  </ul>
+  <h3>New in 2.2.14 – weak signals recognised too, more accurate frequencies and tuning</h3>
   <ul>
     <li><b>Weak signals are recognised too</b>: SSTV, SITOR, RTTY (off tune as well), weather fax, STANAG 4285 and MIL-STD-188-110A. Recognising is not decoding: with a weak signal the text or the picture may be incomplete or missing, and the window says so.</li>
     <li><b>Card for unknown FSK signals</b>: it shows the measurements (speed, shift, duration) and says if you met them before. The list stays on your PC.</li>
@@ -190,7 +201,7 @@
 
   <h2>What it does</h2>
   <div class="grid">
-    <div class="card"><h3>Two ways to receive</h3><p>RSPdx / RSPdx-R2 direct (SDRplay API 3.x), or any receiver running in SDRconnect through its WebSocket interface.</p></div>
+    <div class="card"><h3>Two ways to receive</h3><p>RSPdx / RSPdx-R2 direct (SDRplay API 3.x), RSP1A / RSP1B direct (experimental), or any receiver running in SDRconnect through its WebSocket interface.</p></div>
     <div class="card"><h3>Spectrum and waterfall</h3><p>Click-to-tune, zoom, adjustable speed, band scanner with SNR threshold, audio recording and short IQ captures.</p></div>
     <div class="card"><h3>Frequency database</h3><p>EiBi, AOKI, HFCC and utility logs: shows what should be on the air at the current UTC time and the suggested mode.</p></div>
     <div class="card"><h3>New: VHF / UHF</h3><p>ADS-B with aircraft map, AIS ships, ACARS and VDL2, FM RDS, DAB+, 433/868 MHz sensors. Clean FM and NFM listening.</p></div>
@@ -212,26 +223,26 @@
   <h2>Requirements</h2>
   <ul>
     <li>Windows 10 or 11, 64-bit; 8 GB RAM and 12 GB free disk space recommended.</li>
-    <li>SDRplay receiver: RSPdx / RSPdx-R2 direct (SDRplay API 3.x installed) or any SDRplay radio through SDRconnect. Experimental: RTL-SDR dongles.</li>
+    <li>SDRplay receiver: RSPdx / RSPdx-R2 direct (SDRplay API 3.x installed), RSP1A / RSP1B direct (experimental), or any SDRplay radio through SDRconnect. Experimental: RTL-SDR dongles.</li>
     <li>Optional: a virtual audio cable (VB-CABLE) for external decoders.</li>
   </ul>
 
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.8 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.14_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.15_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.14_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">2928602a5642422f343b752e77163ad6757455898b5e7d28b3991815f8d20bd2</code></li>
-      <li><code>CiArpeConnect_2.2.14_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">acf4fdefb97b1ee6c02a9f9a090284c17f0451f85fa61cd7b484c83b2258358b</code></li>
+      <li><code>CiArpeConnect_2.2.15_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">a9c746749dbbb50ee7f503097de747091a58b55ee6925ec87313ea7b85c1eede</code></li>
+      <li><code>CiArpeConnect_2.2.15_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">83ce961e5de985762762fa0870fde99c32853646f7fb6c5bab10f875a79746a8</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.14_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.14_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.15_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.15_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
-    <li>For a direct RSPdx: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12), open <i>Preferences</i>, <b>switch on the WebSocket server</b> (port 5454), keep <i>WebSocket TLS and authentication</i> <b>off</b>, then start the receiver: CiArpeConnect can connect only while SDRconnect is playing.</li>
+    <li>For a direct RSPdx, RSP1A or RSP1B: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12), open <i>Preferences</i>, <b>switch on the WebSocket server</b> (port 5454), keep <i>WebSocket TLS and authentication</i> <b>off</b>, then start the receiver: CiArpeConnect can connect only while SDRconnect is playing.</li>
     <li>Start CiArpeConnect: the 14-day trial begins at the first start, with every feature.</li>
   </ol>
 
