@@ -11,7 +11,7 @@ Ricevi **POCSAG/FLEX, radiosonde (RS41, DFM, M10, M20), DSC VHF canale 70 (156,5
 - **In inglese**: tradotte le scritte rimaste nelle finestre ACARS, VDL2, DSC, 406, DAB+ e TV.
 - **RSP1B in diretto (sempre SPERIMENTALE)**: un utente ha ricevuto dal vivo anche il DAB+ e l'ACARS digitale (VDL2). La RSP1A non è ancora confermata; la TV non le usa.
 - La **TV digitale** (DVB-T, sperimentale) e la trascrizione aerei sperimentale restano come nella 2.2.16, a parte le traduzioni. Prezzo invariato, 47 €; le licenze già attive restano valide.
-- Difetto noto: su un PC con RSP1B il programma si è chiuso da solo due volte mentre lavorava un decoder. Non conosciamo ancora la causa: se succede anche a te, mandaci il diario delle cadute a ciarpeservizio@gmail.com.
+- Difetto noto: su un PC con RSP1B il programma si è chiuso da solo una volta mentre lavorava un decoder. Non conosciamo ancora la causa: se succede anche a te, mandaci il diario delle cadute a ciarpeservizio@gmail.com.
 - Le novità di questa versione sono provate sul PC, con registrazioni e un ricevitore simulato, non ancora con un ricevitore vero.
 ### Novità della 2.2.16
 - **Pannello principale più chiaro**: mentre lavora un decoder VHF/UHF (ACARS, VDL2, DSC, 406, ADS-B, AIS, DAB+, TV) mostra la frequenza del decoder e a quale frequenza e modo torna la radio con STOP.
@@ -150,7 +150,7 @@ Do you receive **POCSAG/FLEX, radiosondes (RS41, DFM, M10, M20), DSC VHF channel
 - **In English**: the remaining texts in the ACARS, VDL2, DSC, 406, DAB+ and TV windows are now translated.
 - **RSP1B used directly (still EXPERIMENTAL)**: one user has also received DAB+ and digital ACARS (VDL2) on the air. The RSP1A is not confirmed yet; TV does not use them.
 - **Digital TV** (DVB-T, experimental) and the experimental aircraft transcription are unchanged from 2.2.16, apart from the translations. Price unchanged, 47 EUR; active licences stay valid.
-- Known problem: on one PC with an RSP1B the program closed by itself twice while a decoder was running. We don't know the cause yet: if it happens to you, please send the crash log to ciarpeservizio@gmail.com.
+- Known problem: on one PC with an RSP1B the program closed by itself once while a decoder was running. We don't know the cause yet: if it happens to you, please send the crash log to ciarpeservizio@gmail.com.
 - The changes in this version were tested on a PC, with recordings and a simulated receiver, not yet with a real one.
 ### What's new in 2.2.16
 - **Clearer main panel**: while a VHF/UHF decoder is running (ACARS, VDL2, DSC, 406, ADS-B, AIS, DAB+, TV) it shows the decoder frequency, and the frequency and mode the radio returns to at STOP.
