@@ -15,7 +15,7 @@ Ricevi **POCSAG/FLEX, radiosonde (RS41, DFM, M10, M20), DSC VHF canale 70 (156,5
 - **In inglese**: tradotte le scritte rimaste nelle finestre HFDL, WEFAX, FT8/FT4 e RTTY. L'analizzatore di segnali ne ha ancora diverse in italiano.
 - **RSP1B in diretto (sempre SPERIMENTALE)**: un utente ha ricevuto dal vivo anche HFDL, RTTY, FT8 e FT4. La RSP1A non è ancora confermata; la TV non le usa.
 - La **TV digitale** (DVB-T, sperimentale) e la trascrizione aerei sperimentale restano come nella 2.2.17. Prezzo invariato, 47 €; le licenze già attive restano valide.
-- Difetti noti: tolta una possibile causa di chiusura improvvisa del programma, ma non sappiamo se sia quella segnalata con la RSP1B; se succede anche a te, mandaci `%LOCALAPPDATA%\CiArpeConnect\logs\program_crashes.log` a ciarpeservizio@gmail.com. Resta aperta una segnalazione di distorsione negli acuti del DAB+.
+- Difetto noto: tolta una possibile causa di chiusura improvvisa del programma, ma non sappiamo se sia quella segnalata con la RSP1B; se succede anche a te, mandaci `%LOCALAPPDATA%\CiArpeConnect\logs\program_crashes.log` a ciarpeservizio@gmail.com.
 - Le novità di questa versione sono provate sul PC, con registrazioni e un ricevitore simulato, non ancora con un ricevitore vero.
 ### Novità della 2.2.17
 - **DAB+**: aggancia anche con il ricevitore un po' fuori sintonia o con echi forti, e la finestra dice cosa manca (segnale debole, sintonia, blocco).
@@ -169,7 +169,7 @@ Do you receive **POCSAG/FLEX, radiosondes (RS41, DFM, M10, M20), DSC VHF channel
 - **In English**: the remaining texts in the HFDL, WEFAX, FT8/FT4 and RTTY windows are now translated. The signal analyzer still has several in Italian.
 - **RSP1B used directly (still EXPERIMENTAL)**: one user has also received HFDL, RTTY, FT8 and FT4 on the air. The RSP1A is not confirmed yet; TV does not use them.
 - **Digital TV** (DVB-T, experimental) and the experimental aircraft transcription are unchanged from 2.2.17. Price unchanged, 47 EUR; active licences stay valid.
-- Known problems: a possible cause of the program closing by itself has been removed, but we don't know if it is the one reported with an RSP1B; if it happens to you, please send `%LOCALAPPDATA%\CiArpeConnect\logs\program_crashes.log` to ciarpeservizio@gmail.com. A report of distortion in the DAB+ treble is still open.
+- Known problem: a possible cause of the program closing by itself has been removed, but we don't know if it is the one reported with an RSP1B; if it happens to you, please send `%LOCALAPPDATA%\CiArpeConnect\logs\program_crashes.log` to ciarpeservizio@gmail.com.
 - The changes in this version were tested on a PC, with recordings and a simulated receiver, not yet with a real one.
 ### What's new in 2.2.17
 - **DAB+**: it now locks with a slightly mistuned receiver or strong echoes too, and the window says what is missing (weak signal, tuning, block).
