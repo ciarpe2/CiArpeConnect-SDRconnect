@@ -69,7 +69,24 @@
 </header>
 
 <main class="wrap">
-  <h2 id="new">New in 2.2.17 – better DAB+ lock, AIS data to other programs, SDRconnect on another PC</h2>
+  <h2 id="new">New in 2.2.18 – automatic weather fax fixed, new waterfall, STOP SCAN</h2>
+  <ul>
+    <li><b>Weather fax</b>: automatic recognition, which did not start in 2.2.17 because a component was missing, works again. If it were not available, the window says so.</li>
+    <li><b>New waterfall</b>: blue, light blue and white, with an even dark background. In SETTINGS &gt; Waterfall look you can choose among five colour scales; the spectrum and the analyzer traces follow. If you had adjusted it by hand, your adjustments stay: for the new background press "Back to the starting look".</li>
+    <li><b>STOP SCAN</b> at the top while a scan is running, and <b>double click</b> on a signal, in the spectrum or in the waterfall, to tune it and centre it.</li>
+    <li><b>FT8/FT4</b>: call and country are those of the transmitting station, not of the called one; RR73 is no longer taken for a locator.</li>
+    <li><b>AUTO CLEAN</b> keeps the voice clean when the signal drops for a few seconds. It only affects listening: decoders and recordings do not change. Under strong hiss very weak voices may come out quieter.</li>
+    <li><b>UPDATE DB</b>: if a source does not answer, its previous data stay and the others are updated (DB PARTIAL).</li>
+    <li><b>Recordings</b>: they close with a notice if the disk is full or the radio stops. If the audio output disappears, the program tries to open it again and says so.</li>
+    <li><b>Other fixes</b>: a small frequency touch-up no longer clears fax and SSTV pictures; memories recall their filter too; W. BLANKER, WSPR, DAB+ list, AOKI and EiBi broadcast days; Esc really stops ADS-B, AIS, DAB+ and TV.</li>
+    <li><b>Frequencies typed by hand</b>: from 1000 up, without a unit, they are kHz even with decimals (7100.5 = 7,100,500 Hz). For MHz add m: 1296.2m.</li>
+    <li><b>In English</b>: the remaining texts in the HFDL, WEFAX, FT8/FT4 and RTTY windows are now translated. The signal analyzer still has several in Italian.</li>
+    <li><b>RSP1B used directly (still EXPERIMENTAL)</b>: one user has also received HFDL, RTTY, FT8 and FT4 on the air. The RSP1A is not confirmed yet; TV does not use them.</li>
+    <li><b>Digital TV</b> (DVB-T, experimental) and the experimental aircraft transcription are unchanged from 2.2.17. Price unchanged, 47 EUR; active licences stay valid.</li>
+    <li>Known problems: a possible cause of the program closing by itself has been removed, but we don't know if it is the one reported with an RSP1B; if it happens to you, please send <code>%LOCALAPPDATA%\CiArpeConnect\logs\program_crashes.log</code> to ciarpeservizio@gmail.com. A report of distortion in the DAB+ treble is still open.</li>
+    <li><small>The changes in this version were tested on a PC, with recordings and a simulated receiver, not yet with a real one.</small></li>
+  </ul>
+  <h3>New in 2.2.17 – better DAB+ lock, AIS data to other programs, SDRconnect on another PC</h3>
   <ul>
     <li><b>DAB+</b>: it now locks with a slightly mistuned receiver or strong echoes too, and the window says what is missing (weak signal, tuning, block).</li>
     <li><b>Trial and licence check</b>: a possible crash of the program is fixed.</li>
@@ -254,16 +271,16 @@
   <h2 id="trial">Free trial – download</h2>
   <p>14 days with all features, no registration, no card. The setup is about 0.8 GB in 2 files that must stay in the same folder. The voice and translation models (about 4.2 GB) are downloaded by the program only when you first use translation.</p>
   <p><a class="btn try" href="https://github.com/ciarpe2/CiArpeConnect-SDRconnect/releases/latest">Download the 2 files from GitHub</a></p>
-  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.17_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
+  <p>On the GitHub page, under <b>Assets</b>, download both <code>CiArpeConnect_2.2.18_Beta_Setup</code> files (.exe and -1.bin), put them in the same folder and run the .exe.</p>
   <p>SHA-256 codes to check the downloaded files (optional):</p>
   <ul>
-      <li><code>CiArpeConnect_2.2.17_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">1e169e3e8bdbbeddc4b2b19090d60e396e7c02c6f7640b02db33f8b20e2cd25e</code></li>
-      <li><code>CiArpeConnect_2.2.17_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">9dc865538832efbb7d69f324052fcb2debf6c9acd111f10f6bd89ec583e1c33c</code></li>
+      <li><code>CiArpeConnect_2.2.18_Beta_Setup-1.bin</code><br><code style="font-size:.8rem;word-break:break-all">1955864251f8b8df51be37edb4f09d1133464235d62e7d5c0b03b36a6f73b4e9</code></li>
+      <li><code>CiArpeConnect_2.2.18_Beta_Setup.exe</code><br><code style="font-size:.8rem;word-break:break-all">3a42fe1b8c9f422b0fe2e2f61c8d70f1b9cbaf44caeebe4a7a66bb94118dd9ba</code></li>
   </ul>
 
   <h2 id="install">Installation step by step</h2>
   <ol class="steps">
-    <li>Put <code>CiArpeConnect_2.2.17_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.17_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
+    <li>Put <code>CiArpeConnect_2.2.18_Beta_Setup.exe</code> and <code>CiArpeConnect_2.2.18_Beta_Setup-1.bin</code> in the same folder (for example Downloads).</li>
     <li>Run the .exe. Windows may show the blue <b>"Windows protected your PC"</b> screen with <b>"Unknown publisher"</b>: the program has no paid code-signing certificate, it is not a virus. Click <i>More info</i>, check the file name, then <i>Run anyway</i>.</li>
     <li>Follow the setup. No administrator rights are needed.</li>
     <li>For a direct RSPdx, RSP1A or RSP1B: install the SDRplay API 3.x from sdrplay.com first. For SDRconnect: start SDRconnect (versions 1.0.10 or 1.0.12), open <i>Preferences</i>, <b>switch on the WebSocket server</b> (port 5454), keep <i>WebSocket TLS and authentication</i> <b>off</b>, then start the receiver: CiArpeConnect can connect only while SDRconnect is playing.</li>
